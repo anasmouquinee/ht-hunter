@@ -7283,9 +7283,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-28T12:07:15.960642+00:00"
+    },
+    "6e1cdab0db0501e2": {
+      "title": "NARSA recrute 103 techniciens, ingénieurs et administrateurs sur concours",
+      "company": "NARSA",
+      "url": "https://joblia.ma/offres-emploi/narsa-recrute-103-techniciens-ingenieurs-et-administrateurs-sur-concours",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 73,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-11-28T18:06:17.941085+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-28T18:06:17.941085+00:00"
+    },
+    "87db99901e003176": {
+      "title": "Responsable amélioration continue",
+      "company": "Linkupvalue",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-am%C3%A9lioration-continue-at-linkupvalue-4494256172",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-am%C3%A9lioration-continue-at-linkupvalue-4494256172",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Amélioration continue"
+      ],
+      "first_seen": "2026-11-28T18:06:17.947671+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-28T18:06:17.947671+00:00"
     }
   },
-  "last_updated": "2026-11-28T12:07:15.960642+00:00",
+  "last_updated": "2026-11-28T18:06:17.947671+00:00",
   "total_applied": 69,
   "total_simulated": 0
 }
