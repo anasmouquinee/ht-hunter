@@ -6745,7 +6745,7 @@
       "company": "Maghreb Steel",
       "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-fiabilit%C3%A9-ing%C3%A9nieure-fiabilit%C3%A9-at-maghreb-steel-4492459105",
       "source": "linkedin_guest",
-      "contact_email": null,
+      "contact_email": "recrutement@maghrebsteel.ma",
       "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-fiabilit%C3%A9-ing%C3%A9nieure-fiabilit%C3%A9-at-maghreb-steel-4492459105",
       "hr_name": null,
       "hr_linkedin_url": null,
@@ -6757,12 +6757,12 @@
         "Amdec"
       ],
       "first_seen": "2026-11-26T12:07:07.092751+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-11-29T18:07:16.358216+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-11-26T12:07:07.092751+00:00"
+      "notified_at": "2026-11-29T18:07:16.358216+00:00"
     },
     "416871c546695f8c": {
       "title": "Responsable Qualite",
@@ -7464,9 +7464,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-29T12:07:32.220654+00:00"
+    },
+    "a4218d8d40438f7f": {
+      "title": "Cost Pilot Engineer",
+      "company": "SEGULA Technologies",
+      "url": "https://ma.linkedin.com/jobs/view/cost-pilot-engineer-at-segula-technologies-4495836483",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/cost-pilot-engineer-at-segula-technologies-4495836483",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 68,
+      "matched_skills": [
+        "Génie industriel",
+        "Qualité"
+      ],
+      "first_seen": "2026-11-29T18:07:13.076085+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-29T18:07:13.076085+00:00"
     }
   },
-  "last_updated": "2026-11-29T12:07:32.220654+00:00",
-  "total_applied": 70,
+  "last_updated": "2026-11-29T18:07:16.358216+00:00",
+  "total_applied": 71,
   "total_simulated": 0
 }
