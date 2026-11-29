@@ -7442,9 +7442,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-29T06:07:22.275084+00:00"
+    },
+    "0df469f58e6b6ef0": {
+      "title": "Business Planning & Analysis Associate (Temporary Fixed-Term Contract)",
+      "company": "Novartis",
+      "url": "https://ma.linkedin.com/jobs/view/business-planning-analysis-associate-temporary-fixed-term-contract-at-novartis-4483448001",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/business-planning-analysis-associate-temporary-fixed-term-contract-at-novartis-4483448001",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 63,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-11-29T12:07:32.220654+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-29T12:07:32.220654+00:00"
     }
   },
-  "last_updated": "2026-11-29T06:07:22.275084+00:00",
+  "last_updated": "2026-11-29T12:07:32.220654+00:00",
   "total_applied": 70,
   "total_simulated": 0
 }
