@@ -939,7 +939,7 @@
       "company": "Scalian",
       "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-apqp-a%C3%A9ronautique-at-scalian-4492441631",
       "source": "linkedin_guest",
-      "contact_email": null,
+      "contact_email": "recrutement.maroc@stelia-aerospace.com",
       "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-apqp-a%C3%A9ronautique-at-scalian-4492441631",
       "hr_name": null,
       "hr_linkedin_url": null,
@@ -950,12 +950,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-24T06:07:26.681259+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-11-29T06:07:22.261332+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-11-24T06:07:26.681259+00:00"
+      "notified_at": "2026-11-29T06:07:22.261332+00:00"
     },
     "7c5bee6dd36b86d1": {
       "title": "Stagiaire Ingénieur en Génie Industriel (H/F)",
@@ -7351,9 +7351,100 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-29T00:08:52.320103+00:00"
+    },
+    "090d8f8d864c6e9c": {
+      "title": "Stage - Technicien industriel junior",
+      "company": "SEGULA Technologies",
+      "url": "https://ma.linkedin.com/jobs/view/stage-technicien-industriel-junior-at-segula-technologies-4495885689",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-technicien-industriel-junior-at-segula-technologies-4495885689",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 96,
+      "matched_skills": [
+        "Génie industriel",
+        "Amélioration continue",
+        "Qualité"
+      ],
+      "first_seen": "2026-11-29T06:07:18.347829+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-29T06:07:18.347829+00:00"
+    },
+    "282b0ba8a077954d": {
+      "title": "Magasinier / Manutentionnaire",
+      "company": "Bacha Coffee",
+      "url": "https://ma.linkedin.com/jobs/view/magasinier-manutentionnaire-at-bacha-coffee-4472489708",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/magasinier-manutentionnaire-at-bacha-coffee-4472489708",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-11-29T06:07:18.355179+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-29T06:07:18.355179+00:00"
+    },
+    "5e3142232968c172": {
+      "title": "Ingénieur Travaux – BTP",
+      "company": "OCBM",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-travaux-%E2%80%93-btp-at-ocbm-4490643965",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-travaux-%E2%80%93-btp-at-ocbm-4490643965",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Planification",
+        "Qualité"
+      ],
+      "first_seen": "2026-11-29T06:07:22.268447+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-29T06:07:22.268447+00:00"
+    },
+    "6da8f447f89944cb": {
+      "title": "Ingénieur Technico-fonctionnel « Gestion des temps »",
+      "company": "Inetum",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-technico-fonctionnel-%C2%AB-gestion-des-temps-%C2%BB-at-inetum-4492203304",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-technico-fonctionnel-%C2%AB-gestion-des-temps-%C2%BB-at-inetum-4492203304",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Industrialisation"
+      ],
+      "first_seen": "2026-11-29T06:07:22.275084+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-29T06:07:22.275084+00:00"
     }
   },
-  "last_updated": "2026-11-29T00:08:52.320103+00:00",
-  "total_applied": 69,
+  "last_updated": "2026-11-29T06:07:22.275084+00:00",
+  "total_applied": 70,
   "total_simulated": 0
 }
