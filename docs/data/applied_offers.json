@@ -7487,9 +7487,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-29T18:07:13.076085+00:00"
+    },
+    "01b50b3db1cb8e53": {
+      "title": "Stellantis Kénitra : 3 postes en essais moteurs, qualité et automatisme",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/offres-emploi/stellantis-kenitra-3-postes-en-essais-moteurs-qualite-et-automatisme",
+      "source": "joblia",
+      "contact_email": "recrutement.kenitra@stellantis.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 88,
+      "matched_skills": [
+        "Qualité",
+        "Automatisme"
+      ],
+      "first_seen": "2026-11-30T00:09:00.016835+00:00",
+      "applied": true,
+      "applied_at": "2026-11-30T00:09:00.016835+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T00:09:00.016835+00:00"
+    },
+    "8fd6ef94431cf275": {
+      "title": "NSK Morocco recrute 9 profils techniques, finance et qualité à Tanger",
+      "company": "NSK Morocco",
+      "url": "https://joblia.ma/offres-emploi/nsk-morocco-recrute-9-profils-techniques-finance-et-qualite-a-tanger",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-11-30T00:09:05.717938+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T00:09:05.717938+00:00"
     }
   },
-  "last_updated": "2026-11-29T18:07:16.358216+00:00",
-  "total_applied": 71,
+  "last_updated": "2026-11-30T00:09:05.717938+00:00",
+  "total_applied": 72,
   "total_simulated": 0
 }
