@@ -7578,9 +7578,97 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-30T06:07:28.036954+00:00"
+    },
+    "1ab2b5b6da23592c": {
+      "title": "Responsable Qualité (F/H) - Casablanca - Français - Anglais",
+      "company": "Concentrix",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-qualit%C3%A9-f-h-casablanca-fran%C3%A7ais-anglais-at-concentrix-4496346292",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-qualit%C3%A9-f-h-casablanca-fran%C3%A7ais-anglais-at-concentrix-4496346292",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-11-30T12:06:27.794105+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T12:06:27.794105+00:00"
+    },
+    "fea8b32d04c62dfc": {
+      "title": "Chargée Sécurité & Environnement",
+      "company": "KITEA Group",
+      "url": "https://www.rekrute.com/offre-emploi-chargee-securite-environnement-recrutement-kitea-group-casablanca-189080.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Amélioration continue"
+      ],
+      "first_seen": "2026-11-30T12:07:01.433796+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T12:07:01.433796+00:00"
+    },
+    "f3412d8dd1ed6024": {
+      "title": "Chargé de stock et approvisionnement - Matière pre",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10500399/Chargé-de-stock-et-approvisionnement-Matière-pre.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-11-30T12:07:03.982253+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T12:07:03.982253+00:00"
+    },
+    "4f94eab091d7f752": {
+      "title": "Ingénieur Méthodes opérationnel",
+      "company": "Scalian",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-op%C3%A9rationnel-at-scalian-4367426935",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-op%C3%A9rationnel-at-scalian-4367426935",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Ingénieur méthodes"
+      ],
+      "first_seen": "2026-11-30T12:07:03.988795+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T12:07:03.988795+00:00"
     }
   },
-  "last_updated": "2026-11-30T06:07:28.036954+00:00",
+  "last_updated": "2026-11-30T12:07:03.988795+00:00",
   "total_applied": 72,
   "total_simulated": 0
 }
