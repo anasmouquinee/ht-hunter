@@ -15,6 +15,7 @@ from src.config import config
 from src.mailer.cover_letter_generator import CoverLetterGenerator
 from src.models.offer import JobOffer
 from src.utils.logger import logger
+from src.utils.text_extractor import inject_tracking_pixel
 
 
 class EmailSender:
@@ -33,6 +34,18 @@ class EmailSender:
         self.app_password = config.gmail_app_password
         self.dry_run = config.dry_run
         self.cv_path = config.candidate.cv_path
+        self.tracking_pixel_url = config.tracking_pixel_url
+
+    def _inject_tracking_pixel(self, html_body: str, offer: JobOffer, recipient: str) -> str:
+        """Injects an invisible 1x1 open-tracking pixel into the HTML email body if configured."""
+        return inject_tracking_pixel(
+            html_body=html_body,
+            tracking_pixel_url=self.tracking_pixel_url,
+            offer_id=offer.id or "",
+            company=offer.company or "",
+            title=offer.title or "",
+            recipient=recipient or "",
+        )
 
     def _send_via_resend(
         self,
@@ -163,6 +176,7 @@ class EmailSender:
         subject = CoverLetterGenerator.generate_subject(offer)
         plain_body = CoverLetterGenerator.generate_body(offer)
         html_body = CoverLetterGenerator.generate_html_body(offer)
+        html_body = self._inject_tracking_pixel(html_body, offer, recipient)
 
         # Simulation Mode
         if self.dry_run:

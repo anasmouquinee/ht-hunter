@@ -135,10 +135,11 @@ class AgentConfig(BaseModel):
     max_emails_per_run: int = Field(default_factory=lambda: int(os.getenv("MAX_EMAILS_PER_RUN", "20")))
     max_offer_age_days: int = Field(default_factory=lambda: int(os.getenv("MAX_OFFER_AGE_DAYS", "14")))
 
-    # Notification Webhooks
+    # Notification Webhooks & Open Tracking
     telegram_bot_token: str = Field(default_factory=lambda: os.getenv("TELEGRAM_BOT_TOKEN", ""))
     telegram_chat_id: str = Field(default_factory=lambda: os.getenv("TELEGRAM_CHAT_ID", ""))
     discord_webhook_url: str = Field(default_factory=lambda: os.getenv("DISCORD_WEBHOOK_URL", ""))
+    tracking_pixel_url: str = Field(default_factory=lambda: os.getenv("TRACKING_PIXEL_URL", ""))
 
     # AI / LLM Evaluation (Optional)
     gemini_api_key: str = Field(default_factory=lambda: os.getenv("GEMINI_API_KEY", ""))

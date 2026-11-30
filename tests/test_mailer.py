@@ -90,3 +90,58 @@ def test_formal_cover_letter_custom_offer(tmp_path):
     )
     assert paths["txt"].exists()
     assert paths["html"].exists()
+
+
+def test_tracking_pixel_injection():
+    offer = JobOffer(
+        id="offer123",
+        title="Ingénieur Production",
+        company="LEONI Maroc",
+        url="https://example.com/leoni",
+        source="rekrute",
+        contact_email="recrutement@leoni.com",
+    )
+
+    sender = EmailSender()
+    html = "<html><body><p>Bonjour</p></body></html>"
+
+    # Without tracking_pixel_url configured, HTML is unchanged
+    sender.tracking_pixel_url = ""
+    assert sender._inject_tracking_pixel(html, offer, "recrutement@leoni.com") == html
+
+    # With tracking_pixel_url configured, 1x1 img pixel is injected before </body>
+    sender.tracking_pixel_url = "https://script.google.com/macros/s/abc/exec"
+    tracked = sender._inject_tracking_pixel(html, offer, "recrutement@leoni.com")
+    assert '<img src="https://script.google.com/macros/s/abc/exec?' in tracked
+    assert "company=LEONI+Maroc" in tracked
+    assert "offer_id=offer123" in tracked
+    assert 'width="1" height="1"' in tracked
+    assert tracked.endswith("</body></html>")
+
+
+def test_digest_tracking_pixel_injection(monkeypatch):
+    from src.config import config
+    from src.notifier.anonymous_digest import AnonymousDigestNotifier
+    from src.utils.text_extractor import inject_tracking_pixel
+
+    monkeypatch.setattr(config, "tracking_pixel_url", "https://script.google.com/macros/s/xyz/exec")
+    digest = AnonymousDigestNotifier()
+    offer = JobOffer(
+        id="o1",
+        title="Ingénieur Qualité",
+        company="SEWS",
+        url="https://example.com/sews",
+        source="rekrute",
+    )
+    html = digest.build_digest_html([offer])
+    tracked = inject_tracking_pixel(
+        html_body=html,
+        tracking_pixel_url=config.tracking_pixel_url,
+        offer_id="digest",
+        company="Digest Houda Tazi",
+        title="Veille Emploi (1 offres)",
+        recipient=digest.recipient,
+    )
+    assert '<img src="https://script.google.com/macros/s/xyz/exec?' in tracked
+    assert "offer_id=digest" in tracked
+    assert "company=Digest+Houda+Tazi" in tracked

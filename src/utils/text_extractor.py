@@ -4,6 +4,37 @@ import re
 from typing import List, Optional
 from urllib.parse import urlparse, urlunparse, parse_qsl, urlencode
 
+
+def inject_tracking_pixel(
+    html_body: str,
+    tracking_pixel_url: str,
+    offer_id: str = "",
+    company: str = "",
+    title: str = "",
+    recipient: str = "",
+) -> str:
+    """Injects an invisible 1x1 open-tracking pixel into an HTML email body if configured."""
+    base_url = (tracking_pixel_url or "").strip()
+    if not base_url:
+        return html_body
+
+    params = urlencode({
+        "offer_id": offer_id,
+        "company": company,
+        "title": title,
+        "to": recipient,
+    })
+    separator = "&" if "?" in base_url else "?"
+    pixel_url = f"{base_url}{separator}{params}"
+    pixel_tag = (
+        f'<img src="{pixel_url}" width="1" height="1" alt="" '
+        f'style="display:none;width:1px;height:1px;border:0;" />'
+    )
+
+    if "</body>" in html_body.lower():
+        return re.sub(r"</body>", f"{pixel_tag}</body>", html_body, count=1, flags=re.IGNORECASE)
+    return f"{html_body}{pixel_tag}"
+
 TRACKING_PARAMS = {
     "refid", "trk", "trackingid", "position", "pagenum", "currentjobid",
     "fbclid", "gclid", "_ga", "mc_cid", "mc_eid"

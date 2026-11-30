@@ -11,6 +11,7 @@ from typing import List, Optional
 from src.config import config
 from src.models.offer import JobOffer
 from src.utils.logger import logger
+from src.utils.text_extractor import inject_tracking_pixel
 
 
 class AnonymousDigestNotifier:
@@ -121,6 +122,14 @@ class AnonymousDigestNotifier:
             return False
 
         html_content = self.build_digest_html(offers)
+        html_content = inject_tracking_pixel(
+            html_body=html_content,
+            tracking_pixel_url=config.tracking_pixel_url,
+            offer_id="digest",
+            company="Digest Houda Tazi",
+            title=f"Veille Emploi ({len(offers)} offres)",
+            recipient=self.recipient,
+        )
         date_str = datetime.now().strftime("%d/%m/%Y")
         subject = f"🎯 [Veille Emploi] {len(offers)} Opportunités en Génie Industriel sélectionnées pour vous ({date_str})"
 
