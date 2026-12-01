@@ -4109,19 +4109,17 @@
       "hr_name": null,
       "hr_linkedin_url": null,
       "is_remunerated": null,
-      "score": 88,
+      "score": 70,
       "matched_skills": [
-        "Industrialisation",
-        "Amélioration continue",
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:23.460085+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:28.565885+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:51.853926+00:00"
+      "notified_at": "2026-12-01T12:08:28.565885+00:00"
     },
     "b7d5f1848febc146": {
       "title": "NSK Steering Systems Morocco recrute un stagiaire process engineer à Tanger",
@@ -4231,12 +4229,12 @@
         "Logistique"
       ],
       "first_seen": "2026-11-25T00:17:34.613975+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:31.673559+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.489735+00:00"
+      "notified_at": "2026-12-01T12:08:31.673559+00:00"
     },
     "5af9bc20c61cebad": {
       "title": "Rejoignez ATI en tant qu’Ingénieur en Développement Commercial et Industriel",
@@ -4486,17 +4484,17 @@
       "hr_name": null,
       "hr_linkedin_url": null,
       "is_remunerated": null,
-      "score": 83,
+      "score": 70,
       "matched_skills": [
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:41.691383+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:34.458116+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.533196+00:00"
+      "notified_at": "2026-12-01T12:08:34.458116+00:00"
     },
     "695fc8d6ec449f47": {
       "title": "Capgemini Engineering recrute des Ingénieurs Qualité",
@@ -4552,17 +4550,17 @@
       "hr_name": null,
       "hr_linkedin_url": null,
       "is_remunerated": null,
-      "score": 83,
+      "score": 78,
       "matched_skills": [
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:44.374658+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:37.549122+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.537975+00:00"
+      "notified_at": "2026-12-01T12:08:37.549122+00:00"
     },
     "e731ca8a195c6e5f": {
       "title": "TDM Aerospace ouvre des postes d’Agents Logistique en intérim à Nouaceur",
@@ -4765,12 +4763,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:18:05.674093+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:40.560151+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.527468+00:00"
+      "notified_at": "2026-12-01T12:08:40.560151+00:00"
     },
     "abc681e062fb87c8": {
       "title": "Safran recrute des Auditeurs Qualité en CDI",
@@ -4787,12 +4785,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:18:11.187436+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:43.390576+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.532358+00:00"
+      "notified_at": "2026-12-01T12:08:43.390576+00:00"
     },
     "e5591add0876cddc": {
       "title": "Postes de stagiaires ingénieurs à pourvoir chez Leader Food à Casablanca",
@@ -5115,12 +5113,12 @@
         "Supply chain"
       ],
       "first_seen": "2026-11-25T00:18:31.385940+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:46.220852+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.580279+00:00"
+      "notified_at": "2026-12-01T12:08:46.220852+00:00"
     },
     "79cd7568b4877c3d": {
       "title": "Logistique et supply chain: SEBN Maroc recrute 3 profils à Bouknadel",
@@ -5386,12 +5384,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:18:53.776043+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:49.242018+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.374893+00:00"
+      "notified_at": "2026-12-01T12:08:49.242018+00:00"
     },
     "eb7f4ef896ad9981": {
       "title": "Jeunes diplômés: GCF Maroc recrute des ingénieurs et techniciens dans la région de Marrakech",
@@ -5498,12 +5496,12 @@
         "Logistique"
       ],
       "first_seen": "2026-11-25T00:19:03.246686+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:52.161143+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.384851+00:00"
+      "notified_at": "2026-12-01T12:08:52.161143+00:00"
     },
     "5c51fdb8bfc9efc3": {
       "title": "Alpha55 lance un recrutement de jeunes ingénieurs à Casablanca",
@@ -7960,12 +7958,12 @@
         "Qualité"
       ],
       "first_seen": "2026-12-01T06:14:57.542589+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-01T12:08:55.242439+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.542589+00:00"
+      "notified_at": "2026-12-01T12:08:55.242439+00:00"
     },
     "7ed88487442d2d78": {
       "title": "SPIMACO embauche 2 managers en marketing et supply chain pour son usine de Berrechid",
@@ -8034,9 +8032,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-01T06:15:08.354291+00:00"
+    },
+    "625a7097f7122194": {
+      "title": "Responsable Qualité (F/H) - Casablanca - Français - Anglais",
+      "company": "Concentrix",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-qualit%C3%A9-f-h-casablanca-fran%C3%A7ais-anglais-at-concentrix-4496735131",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-qualit%C3%A9-f-h-casablanca-fran%C3%A7ais-anglais-at-concentrix-4496735131",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-01T12:08:24.905624+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-01T12:08:24.905624+00:00"
     }
   },
-  "last_updated": "2026-12-01T06:15:08.449711+00:00",
-  "total_applied": 92,
+  "last_updated": "2026-12-01T12:08:55.242439+00:00",
+  "total_applied": 102,
   "total_simulated": 0
 }
