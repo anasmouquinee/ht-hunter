@@ -87,7 +87,7 @@ function askGemini(userMessage, category) {
     "Keep your answer concise (3 to 6 lines), practical, and helpful. " +
     "End with a short confirmation that her message was saved for the team (e.g., '✅ L-message dyalek t-sajjel!').";
 
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"];
   const payload = {
     system_instruction: { parts: [{ text: systemPrompt }] },
     contents: [
@@ -102,29 +102,32 @@ function askGemini(userMessage, category) {
     },
   };
 
-  try {
-    const res = UrlFetchApp.fetch(url, {
-      method: "post",
-      contentType: "application/json",
-      payload: JSON.stringify(payload),
-      muteHttpExceptions: true,
-    });
-    if (res.getResponseCode() === 200) {
-      const data = JSON.parse(res.getContentText());
-      const text =
-        data &&
-        data.candidates &&
-        data.candidates[0] &&
-        data.candidates[0].content &&
-        data.candidates[0].content.parts &&
-        data.candidates[0].content.parts[0] &&
-        data.candidates[0].content.parts[0].text;
-      if (text) {
-        return text.trim();
+  for (let i = 0; i < models.length; i++) {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${models[i]}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+    try {
+      const res = UrlFetchApp.fetch(url, {
+        method: "post",
+        contentType: "application/json",
+        payload: JSON.stringify(payload),
+        muteHttpExceptions: true,
+      });
+      if (res.getResponseCode() === 200) {
+        const data = JSON.parse(res.getContentText());
+        const text =
+          data &&
+          data.candidates &&
+          data.candidates[0] &&
+          data.candidates[0].content &&
+          data.candidates[0].content.parts &&
+          data.candidates[0].content.parts[0] &&
+          data.candidates[0].content.parts[0].text;
+        if (text) {
+          return text.trim();
+        }
       }
+    } catch (err) {
+      Logger.log("Gemini error (" + models[i] + "): " + err);
     }
-  } catch (err) {
-    Logger.log("Gemini error: " + err);
   }
 
   return fallbackReply(userMessage, category);
