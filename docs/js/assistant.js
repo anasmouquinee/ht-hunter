@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HOUDA TAZI · CAREER ASSISTANT (Darija + Français)
+   HOUDA TAZI · CAREER ASSISTANT (JSONP + Darija + Français)
    ========================================================================== */
 
 (function () {
@@ -19,7 +19,7 @@
   const syncStatus = document.getElementById("sync-status");
   const quickChips = document.querySelectorAll(".chip-btn");
 
-  const HISTORY_KEY = "ht_assistant_history_v2";
+  const HISTORY_KEY = "ht_assistant_history_v3";
 
   function nowTime() {
     return new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
@@ -74,10 +74,7 @@
     const welcomeText =
       "Salam Houda! Ana l-Agent dyalek dyal l-khedma (Génie Industriel).\n\n" +
       "Kolla nhar kansift lik l-offres li kaynasbou l-profil dyalek (Production, Qualité, Supply Chain, Lean). " +
-      "Hna tqedri tehdri m3aya b Darija wla b Français:\n" +
-      "• Sewlini 3la ay entretien wla charika (LEONI, SEWS, Renault, OCP...)\n" +
-      "• Gouli liya ila bghiti tbeddli l-mdina wla nou3 dyal l-postes\n" +
-      "• 3tini ra2yek f ay offre wslatek f l-email.";
+      "Hna tqedri tehdri m3aya b Darija wla b Français — sewlini 3la ay entretien, charika, wla 3tini ra2yek f l-offres.";
 
     appendMessage("agent", welcomeText, nowTime(), false);
   }
@@ -88,8 +85,8 @@
     if (lower.includes("entretien") || lower.includes("interview") || lower.includes("prépar") || lower.includes("prepar")) {
       return (
         "Bach t-préparer l-entretien en Génie Industriel:\n" +
-        "1. Rakkzi 3la l-PFE dyalek f LEONI Berrechid (amélioration d'efficience ligne LAD MERGE P2JO PPL) b l-ar9am (TRS, temps de cycle, réduction des gaspillages).\n" +
-        "2. Dkouri l-expérience dyalek f SEWS Cabind (productivité) o OCP (bilan matière & goulots d'étranglement).\n" +
+        "1. Rakkzi 3la l-PFE dyalek f LEONI Berrechid (efficience ligne LAD MERGE P2JO PPL) b l-ar9am (TRS, temps de cycle, réduction des gaspillages).\n" +
+        "2. Dkouri l-expérience dyalek f SEWS Cabind (productivité) o OCP (bilan matière & goulots).\n" +
         "3. Wajdi réponse 3la Lean, 5S, SMED, VSM, AMDEC w Ishikawa.\n\n" +
         "L-message dyalek t-sajjel!"
       );
@@ -116,6 +113,49 @@
     return "Chokran a Houda! L-message dyalek t-sajjel o wsel automatiquement.";
   }
 
+  function callJsonp(url, onSuccess, onError) {
+    const cbName = "__htCb_" + Date.now() + "_" + Math.floor(Math.random() * 10000);
+    const script = document.createElement("script");
+    let done = false;
+
+    const timer = setTimeout(() => {
+      if (done) return;
+      done = true;
+      cleanup();
+      onError();
+    }, 15000);
+
+    function cleanup() {
+      clearTimeout(timer);
+      try {
+        delete window[cbName];
+      } catch (_) {
+        window[cbName] = undefined;
+      }
+      if (script.parentNode) {
+        script.parentNode.removeChild(script);
+      }
+    }
+
+    window[cbName] = function (data) {
+      if (done) return;
+      done = true;
+      cleanup();
+      onSuccess(data);
+    };
+
+    script.onerror = function () {
+      if (done) return;
+      done = true;
+      cleanup();
+      onError();
+    };
+
+    const sep = url.includes("?") ? "&" : "?";
+    script.src = `${url}${sep}callback=${encodeURIComponent(cbName)}`;
+    document.head.appendChild(script);
+  }
+
   function handleSend(text) {
     const trimmed = text.trim();
     if (!trimmed) return;
@@ -134,25 +174,21 @@
       context: offerContext || document.title,
     });
 
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 12000);
-
-    fetch(`${trackerEndpoint}?${query.toString()}`, { signal: controller.signal })
-      .then((res) => res.json())
-      .then((data) => {
-        clearTimeout(timer);
+    callJsonp(
+      `${trackerEndpoint}?${query.toString()}`,
+      (data) => {
         const reply = (data && data.reply) ? data.reply : fallbackReply(trimmed, category);
         typingBubble.textContent = reply;
         persistMessage({ role: "agent", text: reply, time: nowTime() });
         syncStatus.textContent = "T-sajjel o wsel";
-      })
-      .catch(() => {
-        clearTimeout(timer);
+      },
+      () => {
         const reply = fallbackReply(trimmed, category);
         typingBubble.textContent = reply;
         persistMessage({ role: "agent", text: reply, time: nowTime() });
         syncStatus.textContent = "T-sajjel";
-      });
+      }
+    );
   }
 
   chatForm.addEventListener("submit", function (e) {

@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Espace Houda · Agent Carrière &amp; Feedback</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2318181b'/><text x='50' y='64' font-family='sans-serif' font-size='42' font-weight='700' fill='%23ffffff' text-anchor='middle'>HT</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d6e66'/><text x='50' y='64' font-family='sans-serif' font-size='42' font-weight='700' fill='%23ffffff' text-anchor='middle'>HT</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/assistant.css?v=2.0">
+  <link rel="stylesheet" href="css/assistant.css?v=3.0">
 </head>
 <body class="assistant-page">
 
@@ -17,8 +17,8 @@
       <a href="index.html" class="assistant-brand">
         <div class="assistant-avatar">HT</div>
         <div>
-          <span class="assistant-brand-title">Agent Carrière · Houda Tazi</span>
-          <span class="assistant-brand-sub">Génie Industriel · Darija &amp; Français</span>
+          <span class="assistant-brand-title">Espace Carrière · Houda Tazi</span>
+          <span class="assistant-brand-sub">Génie Industriel · ENSA El Jadida</span>
         </div>
       </a>
       <a href="index.html" class="back-link">
@@ -32,29 +32,64 @@
 
   <main class="assistant-main">
 
-    <section class="darija-banner" aria-label="Explication en Darija">
-      <h1>Chno hiya had l-blassa? (Espace dyal Houda)</h1>
-      <p>
-        Merhba bik a Houda. Had l-blassa dyalek bach tehder m3a l-Agent li kayqelleb lik 3la l-khedma kolla nhar f Génie Industriel.
-        Ay haja bghiti tsewli 3liha wla tbeddliha f les offres li kaywslouk f l-email, ktebha hna — l-Agent kayjawbek directement w kolchi kaywessel automatiquement.
-      </p>
-      <div class="darija-examples">
-        <div class="darija-example-item">
-          <strong>1. Sewli 3la ay haja</strong>
-          "Kifach n-préparer l-entretien?" wla "Chno n-goul f LEONI / SEWS?"
+    <aside class="sidebar-col" aria-label="Guide et profil">
+      <section class="profile-card">
+        <div class="profile-top">
+          <div class="profile-monogram">HT</div>
+          <div>
+            <h2 class="profile-name">Houda Tazi</h2>
+            <p class="profile-role">Ingénieure d'État · Génie Industriel</p>
+          </div>
         </div>
-        <div class="darija-example-item">
-          <strong>2. 3ti Ra2yek (Feedback)</strong>
-          "Had l-offres zwinin" wla "Had l-poste ma mnasbch l-profil dyali"
+        <div class="profile-tags">
+          <span class="profile-tag">LEONI Berrechid</span>
+          <span class="profile-tag">SEWS Cabind</span>
+          <span class="profile-tag">OCP El Jadida</span>
+          <span class="profile-tag">Lean &amp; Supply Chain</span>
         </div>
-        <div class="darija-example-item">
-          <strong>3. Beddel l-critères</strong>
-          "Qelleb liya kter f Tanger / Casa" wla "Bghit ghir postes Qualité / Supply Chain"
+      </section>
+
+      <section class="darija-banner" aria-label="Explication en Darija">
+        <h1>Chno hiya had l-blassa?</h1>
+        <p>
+          Merhba bik a Houda. Had l-blassa dyalek bach tehder m3a l-Agent li kayqelleb lik 3la l-khedma kolla nhar.
+          Ktebi ay sou2al wla molahada hna — l-Agent kayjawbek daba w kolchi kaywessel automatiquement.
+        </p>
+        <div class="darija-steps">
+          <div class="darija-step">
+            <span class="step-num">1</span>
+            <div>
+              <strong>Sewli 3la ay haja</strong>
+              Préparation entretien, charikat (LEONI, SEWS, Renault, OCP), wla CV.
+            </div>
+          </div>
+          <div class="darija-step">
+            <span class="step-num">2</span>
+            <div>
+              <strong>3ti Ra2yek (Feedback)</strong>
+              Gouli lina wach l-offres li kaywslouk f l-email mnasbin wla la.
+            </div>
+          </div>
+          <div class="darija-step">
+            <span class="step-num">3</span>
+            <div>
+              <strong>Beddel l-critères</strong>
+              Talbi n-zidou chi mdina (Casa, Tanger, Kénitra...) wla postes jdad.
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </aside>
 
     <section class="chat-card" aria-label="Discussion avec l'Agent">
+      <div class="chat-topbar">
+        <div>
+          <h2 class="chat-topbar-title">Agent Carrière IA</h2>
+          <p class="chat-topbar-sub">Réponse instantanée + suivi automatique</p>
+        </div>
+        <span class="lang-pill">Darija &amp; Français</span>
+      </div>
+
       <div id="chat-messages" class="chat-messages"></div>
 
       <div class="quick-chips" aria-label="Questions rapides">
@@ -110,6 +145,6 @@
 
   </main>
 
-  <script src="js/assistant.js?v=2.0"></script>
+  <script src="js/assistant.js?v=3.0"></script>
 </body>
 </html>

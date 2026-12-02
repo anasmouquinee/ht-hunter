@@ -176,21 +176,35 @@ function buildAssistantHtml() {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Espace Houda · Agent Carrière</title>
   <style>
-    :root{--bg:#f6f5f2;--card:#ffffff;--subtle:#f0eee9;--line:#e2dfd7;--ink:#18181b;--muted:#52525b;--accent:#0f766e;--accent-h:#115e59}
+    :root{--bg:#f8f7f4;--card:#ffffff;--subtle:#f1efe9;--line:#e5e2dc;--ink:#18181b;--muted:#52525b;--accent:#0d6e66;--accent-h:#0a5750;--soft:#eef7f6}
     *{box-sizing:border-box}
-    body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);margin:0;padding:20px 16px;line-height:1.55}
-    .wrap{max-width:740px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
-    .banner{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 1px 3px rgba(24,24,27,.06)}
-    .banner h1{margin:0 0 6px;font-size:19px;font-weight:700}
-    .banner p{margin:0;font-size:14px;line-height:1.6;color:var(--muted)}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(24,24,27,.06);overflow:hidden}
-    .msgs{padding:18px;display:flex;flex-direction:column;gap:12px;max-height:420px;overflow-y:auto}
-    .msg{padding:11px 14px;border-radius:12px;font-size:14px;line-height:1.55;max-width:84%;white-space:pre-line}
-    .agent{background:var(--subtle);border:1px solid var(--line);color:var(--ink);align-self:flex-start;border-bottom-left-radius:4px}
+    body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);margin:0;padding:24px 16px;line-height:1.55}
+    .grid{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:310px 1fr;gap:20px;align-items:start}
+    .side{display:flex;flex-direction:column;gap:14px}
+    .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 1px 2px rgba(24,24,27,.05)}
+    .ptop{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+    .av{width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;flex-shrink:0}
+    .pname{margin:0;font-size:15.5px;font-weight:700}
+    .prole{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:6px}
+    .tag{font-size:12px;background:var(--bg);border:1px solid var(--line);padding:4px 8px;border-radius:6px}
+    .box h1{margin:0 0 8px;font-size:17px;font-weight:700}
+    .box p{margin:0 0 12px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+    .steps{display:flex;flex-direction:column;gap:8px}
+    .step{display:flex;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12.5px;color:var(--muted)}
+    .num{width:22px;height:22px;border-radius:6px;background:var(--soft);color:var(--accent);font-weight:700;display:grid;place-items:center;flex-shrink:0}
+    .step strong{display:block;color:var(--ink);font-size:13px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px -6px rgba(24,24,27,.08);display:flex;flex-direction:column;height:600px;overflow:hidden}
+    .top{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+    .top h2{margin:0;font-size:15px;font-weight:700}
+    .pill{font-size:12px;font-weight:600;color:var(--accent);background:var(--soft);border:1px solid #cce7e4;padding:4px 10px;border-radius:999px}
+    .msgs{flex:1;padding:18px;display:flex;flex-direction:column;gap:12px;overflow-y:auto;background:#fcfcfa}
+    .msg{padding:11px 15px;border-radius:14px;font-size:14px;line-height:1.6;max-width:82%;white-space:pre-line}
+    .agent{background:var(--card);border:1px solid var(--line);color:var(--ink);align-self:flex-start;border-bottom-left-radius:4px}
     .user{background:var(--accent);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
     .chips{padding:10px 16px;border-top:1px solid var(--line);background:var(--bg);display:flex;flex-wrap:wrap;gap:8px}
-    .chip{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:8px;min-height:36px;padding:6px 12px;font-size:13px;font-weight:500;cursor:pointer}
-    .chip:hover{border-color:var(--accent);background:#f0fdfa}
+    .chip{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:8px;min-height:36px;padding:6px 12px;font-size:12.5px;font-weight:500;cursor:pointer}
+    .chip:hover{border-color:var(--accent);background:var(--soft)}
     form{padding:14px 16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px;background:var(--card)}
     .row{display:flex;gap:10px;align-items:flex-end}
     textarea{flex:1;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:14px;resize:none;min-height:44px}
@@ -199,15 +213,35 @@ function buildAssistantHtml() {
     button[type=submit]{background:var(--accent);color:#fff;border:none;border-radius:10px;min-height:44px;padding:0 20px;font-weight:600;font-size:14px;cursor:pointer}
     button[type=submit]:hover{background:var(--accent-h)}
     .st{font-size:12.5px;color:var(--muted)}
+    @media(max-width:820px){.grid{grid-template-columns:1fr}.card{height:540px}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="banner">
-      <h1>Chno hiya had l-blassa? (Espace dyal Houda)</h1>
-      <p>Merhba bik a Houda. Hna tqedri tehder m3a l-Agent li kayqelleb lik 3la l-khedma kolla nhar f Génie Industriel: 3ti ra2yek f l-offres, sewli 3la entretien wla charika, wla t-talbi tbeddli l-mdoun wla les postes.</p>
-    </div>
-    <div class="card">
+  <div class="grid">
+    <aside class="side">
+      <div class="box">
+        <div class="ptop">
+          <div class="av">HT</div>
+          <div><p class="pname">Houda Tazi</p><p class="prole">Ingénieure d'État · Génie Industriel</p></div>
+        </div>
+        <div class="tags">
+          <span class="tag">LEONI Berrechid</span>
+          <span class="tag">SEWS Cabind</span>
+          <span class="tag">OCP El Jadida</span>
+        </div>
+      </div>
+      <div class="box">
+        <h1>Chno hiya had l-blassa?</h1>
+        <p>Merhba bik a Houda. Hna tqedri tehder m3a l-Agent li kayqelleb lik 3la l-khedma kolla nhar f Génie Industriel.</p>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><div><strong>Sewli 3la ay haja</strong>Préparation entretien, charikat, wla CV.</div></div>
+          <div class="step"><span class="num">2</span><div><strong>3ti Ra2yek</strong>Gouli lina wach l-offres f l-email mnasbin.</div></div>
+          <div class="step"><span class="num">3</span><div><strong>Beddel l-critères</strong>Zid chi mdina wla postes jdad.</div></div>
+        </div>
+      </div>
+    </aside>
+    <section class="card">
+      <div class="top"><h2>Agent Carrière IA</h2><span class="pill">Darija &amp; Français</span></div>
       <div id="msgs" class="msgs"></div>
       <div class="chips">
         <button type="button" class="chip" data-cat="Question Entretien" data-txt="Kifach n-préparer l-entretien f Génie Industriel?">Préparation entretien</button>
@@ -229,32 +263,32 @@ function buildAssistantHtml() {
           <button type="submit">Sift</button>
         </div>
       </form>
-    </div>
+    </section>
   </div>
   <script>
     const SELF_URL = ${JSON.stringify(selfUrl)};
     const msgs = document.getElementById("msgs"), f = document.getElementById("f"), inp = document.getElementById("inp"), cat = document.getElementById("cat"), st = document.getElementById("st");
     function add(cls, txt){const d=document.createElement("div");d.className="msg "+cls;d.textContent=txt;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;}
     add("agent","Salam Houda! Ana l-Agent dyalek dyal l-khedma. Sewlini 3la ay entretien, charika, wla 3tini ra2yek f l-offres b Darija wla b Français.");
+    function jsonp(url, ok, err){
+      const cb="__htCb_"+Date.now()+"_"+Math.floor(Math.random()*9999), s=document.createElement("script");
+      let done=false;
+      const t=setTimeout(()=>{if(done)return;done=true;clean();err();},15000);
+      function clean(){clearTimeout(t);try{delete window[cb];}catch(_){window[cb]=undefined;}if(s.parentNode)s.parentNode.removeChild(s);}
+      window[cb]=function(d){if(done)return;done=true;clean();ok(d);};
+      s.onerror=function(){if(done)return;done=true;clean();err();};
+      s.src=url+(url.indexOf("?")>=0?"&":"?")+"callback="+encodeURIComponent(cb);
+      document.head.appendChild(s);
+    }
     function send(txt){
       const t=txt.trim(); if(!t) return;
       add("user",t); inp.value=""; st.textContent="Envoi en cours...";
       const typing=add("agent","Kaykteb l-jawab...");
       const q=new URLSearchParams({action:"feedback",category:cat.value,message:t,context:"Email Digest Assistant"});
-      const controller=new AbortController();
-      const timer=setTimeout(()=>controller.abort(),12000);
-      fetch(SELF_URL+"?"+q.toString(),{signal:controller.signal})
-        .then(r=>r.json())
-        .then(res=>{
-          clearTimeout(timer);
-          typing.textContent=(res&&res.reply)?res.reply:"Chokran a Houda! L-message dyalek t-sajjel.";
-          st.textContent="T-sajjel o wsel";
-        })
-        .catch(()=>{
-          clearTimeout(timer);
-          typing.textContent="Chokran a Houda! L-message dyalek t-sajjel.";
-          st.textContent="T-sajjel";
-        });
+      jsonp(SELF_URL+"?"+q.toString(),
+        res=>{typing.textContent=(res&&res.reply)?res.reply:"Chokran a Houda! L-message dyalek t-sajjel.";st.textContent="T-sajjel o wsel";},
+        ()=>{typing.textContent="Chokran a Houda! L-message dyalek t-sajjel.";st.textContent="T-sajjel";}
+      );
     }
     f.addEventListener("submit",e=>{e.preventDefault();send(inp.value);});
     inp.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();send(inp.value);}});
@@ -269,13 +303,19 @@ function doGet(e) {
     const params = (e && e.parameter) ? e.parameter : {};
     if (params.action === "assistant") {
       return HtmlService.createHtmlOutput(buildAssistantHtml())
-        .setTitle("Agent Carrière · Houda Tazi")
+        .setTitle("Espace Houda · Agent Carrière")
         .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
     }
     if (params.action === "feedback") {
       handleFeedback(params);
       const reply = askGemini(params.message || "", params.category || "");
-      return ContentService.createTextOutput(JSON.stringify({ ok: true, reply: reply }))
+      const jsonPayload = JSON.stringify({ ok: true, reply: reply });
+      const cb = (params.callback || "").replace(/[^a-zA-Z0-9_.$]/g, "");
+      if (cb) {
+        return ContentService.createTextOutput(`${cb}(${jsonPayload})`)
+          .setMimeType(ContentService.MimeType.JAVASCRIPT);
+      }
+      return ContentService.createTextOutput(jsonPayload)
         .setMimeType(ContentService.MimeType.JSON);
     }
     handleTrackingPixel(params);
