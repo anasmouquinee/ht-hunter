@@ -8261,9 +8261,33 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-02T00:09:16.725638+00:00"
+    },
+    "a795118d55c9cd8a": {
+      "title": "Ingénieur fiabilité/Ingénieure fiabilité",
+      "company": "Maghreb Steel",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-fiabilit%C3%A9-ing%C3%A9nieure-fiabilit%C3%A9-at-maghreb-steel-4496701706",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@maghrebsteel.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-fiabilit%C3%A9-ing%C3%A9nieure-fiabilit%C3%A9-at-maghreb-steel-4496701706",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 73,
+      "matched_skills": [
+        "Amélioration continue",
+        "Qualité",
+        "Amdec"
+      ],
+      "first_seen": "2026-12-02T06:07:08.921292+00:00",
+      "applied": true,
+      "applied_at": "2026-12-02T06:07:08.921292+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T06:07:08.921292+00:00"
     }
   },
-  "last_updated": "2026-12-02T00:09:16.725638+00:00",
-  "total_applied": 105,
+  "last_updated": "2026-12-02T06:07:08.921292+00:00",
+  "total_applied": 106,
   "total_simulated": 0
 }
