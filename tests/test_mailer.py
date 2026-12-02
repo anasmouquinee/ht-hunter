@@ -145,3 +145,22 @@ def test_digest_tracking_pixel_injection(monkeypatch):
     assert '<img src="https://script.google.com/macros/s/xyz/exec?' in tracked
     assert "offer_id=digest" in tracked
     assert "company=Digest+Houda+Tazi" in tracked
+
+
+def test_digest_darija_assistant_section(monkeypatch):
+    from src.config import config
+    from src.notifier.anonymous_digest import AnonymousDigestNotifier
+
+    monkeypatch.setattr(config, "assistant_url", "")
+    monkeypatch.setattr(config, "tracking_pixel_url", "https://script.google.com/macros/s/xyz/exec")
+    digest = AnonymousDigestNotifier()
+    offer = JobOffer(
+        id="o1",
+        title="Ingénieur Qualité",
+        company="SEWS",
+        url="https://example.com/sews",
+        source="rekrute",
+    )
+    html = digest.build_digest_html([offer])
+    assert "Chno hiya had l-blassa?" in html
+    assert "https://script.google.com/macros/s/xyz/exec?action=assistant" in html

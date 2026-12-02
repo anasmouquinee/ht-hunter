@@ -7,6 +7,7 @@ from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
 from typing import List, Optional
+from urllib.parse import urlencode
 
 from src.config import config
 from src.models.offer import JobOffer
@@ -26,6 +27,20 @@ class AnonymousDigestNotifier:
     def __init__(self):
         self.recipient = config.digest_recipient
         self.sender_name = config.digest_sender_name
+
+    def _build_assistant_link(self) -> str:
+        """Builds the Darija AI Agent & Feedback URL anonymously."""
+        custom_url = (config.assistant_url or "").strip()
+        tracker = (config.tracking_pixel_url or "").strip()
+        if custom_url:
+            if not tracker:
+                return custom_url
+            sep = "&" if "?" in custom_url else "?"
+            return f"{custom_url}{sep}{urlencode({'endpoint': tracker})}"
+        if tracker:
+            sep = "&" if "?" in tracker else "?"
+            return f"{tracker}{sep}action=assistant"
+        return f"mailto:{config.gmail_user}?subject=Feedback%20Agent%20Carriere"
 
     def build_digest_html(self, offers: List[JobOffer], title: Optional[str] = None) -> str:
         """Builds a high-craft, mobile-responsive HTML newsletter email for industrial job alerts."""
@@ -97,6 +112,20 @@ class AnonymousDigestNotifier:
     <!-- Content Body -->
     <div style="padding:24px 20px;background:#f8fafc;">
       {cards_html}
+
+      <!-- Darija AI Agent & Feedback Box -->
+      <div style="background:linear-gradient(135deg,#0f172a 0%,#134e4a 100%);border:1px solid #0d9488;border-radius:14px;padding:22px;margin-top:20px;color:#ffffff;">
+        <span style="display:inline-block;background:rgba(45,212,191,0.2);color:#5eead4;font-size:11px;font-weight:700;padding:3px 10px;border-radius:12px;margin-bottom:10px;letter-spacing:0.04em;">🇲🇦 ESPACE DARIJA · AGENT IA &amp; FEEDBACK</span>
+        <h3 style="margin:0 0 8px 0;font-size:18px;color:#ffffff;">💬 Bghiti tsewli wla te3ti ra2yek? Hdar m3a l-Agent dyalek!</h3>
+        <p style="margin:0 0 12px 0;font-size:13.5px;line-height:1.6;color:#e2e8f0;">
+          <strong>Chno hiya had l-blassa?</strong> Hada l-espace dyalek bach tehder m3a l-Agent IA li kayqelleb lik 3la l-khedma kolla nhar:
+          tqedri <strong>te3ti ra2yek</strong> f had l-offres, <strong>tsewli</strong> 3la ay charika wla préparation dyal l-entretien,
+          wla <strong>t-talbi</strong> mennou ybeddel l-mdoun wla les postes li bagha.
+        </p>
+        <div style="text-align:center;margin-top:14px;">
+          <a href="{html.escape(self._build_assistant_link())}" target="_blank" style="display:inline-block;background:#14b8a6;color:#042f2e;text-decoration:none;font-size:14px;font-weight:800;padding:11px 22px;border-radius:10px;">💬 Hdar m3a l-Agent / 3ti Ra2yek →</a>
+        </div>
+      </div>
     </div>
 
     <!-- Footer -->

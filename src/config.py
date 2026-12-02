@@ -113,6 +113,7 @@ class AgentConfig(BaseModel):
     digest_enabled: bool = Field(default_factory=lambda: os.getenv("DIGEST_ENABLED", "true").lower() in ("true", "1", "yes"))
     digest_recipient: str = Field(default_factory=lambda: os.getenv("DIGEST_RECIPIENT", "tazihouda1108@gmail.com"))
     digest_sender_name: str = Field(default_factory=lambda: os.getenv("DIGEST_SENDER_NAME", "Veille Opportunités Emploi · Génie Industriel"))
+    assistant_url: str = Field(default_factory=lambda: os.getenv("ASSISTANT_URL", ""))
 
     # LinkedIn & Platform Accounts
     linkedin_li_at: str = Field(default_factory=lambda: os.getenv("LINKEDIN_LI_AT", ""))

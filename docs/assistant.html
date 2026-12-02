@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espace Houda · Hdar m3a l-Agent &amp; Feedback</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2309090b'/><text x='50' y='64' font-family='sans-serif' font-size='44' font-weight='900' fill='%2306b6d4' text-anchor='middle'>HT</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css?v=3.2">
+  <link rel="stylesheet" href="css/assistant.css?v=1.0">
+</head>
+<body class="assistant-page">
+
+  <header class="assistant-header">
+    <div class="assistant-header-inner">
+      <a href="index.html" class="assistant-brand">
+        <div class="assistant-avatar">HT</div>
+        <div>
+          <span class="assistant-brand-title">Agent Carrière · Houda Tazi</span>
+          <span class="assistant-brand-sub"><span class="status-dot"></span> En ligne · Darija &amp; Français</span>
+        </div>
+      </a>
+      <a href="index.html" class="back-link">← Retour Dashboard</a>
+    </div>
+  </header>
+
+  <main class="assistant-main">
+
+    <!-- Darija Explanation Banner -->
+    <section class="darija-banner" aria-label="Explication en Darija">
+      <span class="darija-badge">🇲🇦 Espace Personnel dyal Houda (Darija)</span>
+      <h1>Chno hiya had l-blassa? (Ach katdir hna?)</h1>
+      <p>
+        Merhba bik a Houda! Had l-blassa dyalek bach <strong>tehder m3a l-Agent IA</strong> li kayqelleb lik 3la l-khedma kolla nhar f Génie Industriel.
+        Ay haja bghiti tsewli 3liha wla tbeddliha f les offres li kaywslouk f l-email, ktebha hna — l-Agent kayjawbek daba w kolchi kaywessel automatiquement!
+      </p>
+      <div class="darija-examples">
+        <div class="darija-example-item">
+          <strong>1. Sewli 3la ay haja</strong>
+          "Kifach n-préparer l-entretien?" wla "Chno n-goul f LEONI / SEWS?"
+        </div>
+        <div class="darija-example-item">
+          <strong>2. 3ti Ra2yek (Feedback)</strong>
+          "Had l-offres zwinin" wla "Had l-poste ma mnasbch l-profil dyali"
+        </div>
+        <div class="darija-example-item">
+          <strong>3. Beddel l-critères</strong>
+          "Qelleb liya kter f Tanger / Casa" wla "Bghit ghir postes Qualité / Supply Chain"
+        </div>
+      </div>
+    </section>
+
+    <!-- Chat Interface -->
+    <section class="chat-card" aria-label="Chat avec l'Agent Carrière">
+      <div id="chat-messages" class="chat-messages"></div>
+
+      <div class="quick-chips" aria-label="Questions rapides">
+        <button type="button" class="chip-btn" data-category="Question Entretien" data-prompt="Kifach n-préparer l-entretien f Génie Industriel?">🎤 Préparation entretien</button>
+        <button type="button" class="chip-btn" data-category="Changement Critères" data-prompt="Bghit n-beddel l-mdina wla les postes li katqelleb 3lihom">📍 Beddel l-mdina / poste</button>
+        <button type="button" class="chip-btn" data-category="Feedback Offres" data-prompt="Had l-offres dyal l-youm ma mnasbinch bzzaf">👎 Offres ma mnasbinch</button>
+        <button type="button" class="chip-btn" data-category="Question CV / Lettre" data-prompt="Bghit n-sewel 3la l-CV wla lettre de motivation">📄 Sewel 3la CV / Lettre</button>
+      </div>
+
+      <form id="chat-form" class="chat-composer">
+        <div class="composer-top">
+          <label>
+            <select id="category-select" class="category-select" aria-label="Catégorie du message">
+              <option value="Question Générale">💬 Sou2al (Question)</option>
+              <option value="Feedback Offres">⭐ Ra2yi f l-offres (Feedback)</option>
+              <option value="Changement Critères">📍 Beddel mdina / poste</option>
+              <option value="Question Entretien">🎤 Préparation entretien</option>
+              <option value="Question CV / Lettre">📄 CV / Lettre</option>
+            </select>
+          </label>
+          <span id="sync-status" class="sync-status">🔒 Prêt · Connecté automatiquement</span>
+        </div>
+
+        <div class="composer-input-row">
+          <textarea
+            id="message-input"
+            class="composer-textarea"
+            rows="2"
+            placeholder="Kteb hna b Darija wla b Français... (ex: Bghit offres kter f Casa / Kifach n-jawb f entretien?)"
+            required
+          ></textarea>
+          <button type="submit" class="send-btn">Sift (Envoyer) →</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="js/assistant.js?v=1.0"></script>
+</body>
+</html>
