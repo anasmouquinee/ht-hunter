@@ -74,26 +74,29 @@ function fallbackReply(userMessage, category) {
 }
 
 function askGemini(userMessage, category) {
-  if (!GEMINI_API_KEY) {
+  const apiKey = (GEMINI_API_KEY || "").trim();
+  if (!apiKey) {
+    Logger.log("GEMINI_API_KEY is empty; using fallback reply.");
     return fallbackReply(userMessage, category);
   }
 
-  const systemPrompt =
-    "You are Houda Tazi's personal Career AI Assistant. " +
+  const promptText =
+    "Instructions: You are Houda Tazi's personal Career AI Assistant. " +
     "Profile: Houda Tazi, Ingénieure d'État en Génie Industriel (ENSA El Jadida, 2026, mention Bien). " +
     "Experience: PFE at LEONI Berrechid (amelioration efficience ligne LAD MERGE P2JO PPL), SEWS Cabind Maroc (productivité), OCP El Jadida (bilan matière & goulots). " +
     "Skills: Lean Manufacturing, 5S, SMED, VSM, Kaizen, Supply Chain, Qualité, AMDEC, MSP, IBM ILOG CPLEX, Arena, Python, Excel VBA. " +
     "Reply in warm, clear Moroccan Darija (Latin script, mixed naturally with French industrial terms). " +
     "Keep your answer concise (3 to 6 lines), practical, and helpful. " +
-    "End with a short confirmation that her message was saved for the team (e.g., '✅ L-message dyalek t-sajjel!').";
+    "End with a short confirmation that her message was saved for the team (e.g., '✅ L-message dyalek t-sajjel!').\n\n" +
+    `Catégorie: ${category || "Générale"}\n` +
+    `Message de Houda: ${userMessage}`;
 
-  const models = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"];
+  const models = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-flash-latest"];
   const payload = {
-    system_instruction: { parts: [{ text: systemPrompt }] },
     contents: [
       {
         role: "user",
-        parts: [{ text: `[Catégorie: ${category || "Générale"}] ${userMessage}` }],
+        parts: [{ text: promptText }],
       },
     ],
     generationConfig: {
@@ -103,7 +106,7 @@ function askGemini(userMessage, category) {
   };
 
   for (let i = 0; i < models.length; i++) {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${models[i]}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${models[i]}:generateContent?key=${encodeURIComponent(apiKey)}`;
     try {
       const res = UrlFetchApp.fetch(url, {
         method: "post",
@@ -111,8 +114,10 @@ function askGemini(userMessage, category) {
         payload: JSON.stringify(payload),
         muteHttpExceptions: true,
       });
-      if (res.getResponseCode() === 200) {
-        const data = JSON.parse(res.getContentText());
+      const code = res.getResponseCode();
+      const body = res.getContentText();
+      if (code === 200) {
+        const data = JSON.parse(body);
         const text =
           data &&
           data.candidates &&
@@ -124,6 +129,8 @@ function askGemini(userMessage, category) {
         if (text) {
           return text.trim();
         }
+      } else {
+        Logger.log("Gemini HTTP " + code + " (" + models[i] + "): " + body);
       }
     } catch (err) {
       Logger.log("Gemini error (" + models[i] + "): " + err);
