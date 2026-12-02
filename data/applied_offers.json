@@ -8238,9 +8238,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-01T18:09:03.844057+00:00"
+    },
+    "6b53256df40bca3f": {
+      "title": "SEBN Maroc recrute 4 profils qualité, maintenance, formation et ordonnancement à Bouknadel",
+      "company": "SEBN Maroc",
+      "url": "https://joblia.ma/offres-emploi/sebn-maroc-recrute-4-profils-qualite-maintenance-formation-et-ordonnancement-a-bouknadel",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Ordonnancement",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-02T00:09:16.725638+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T00:09:16.725638+00:00"
     }
   },
-  "last_updated": "2026-12-01T18:09:03.844057+00:00",
+  "last_updated": "2026-12-02T00:09:16.725638+00:00",
   "total_applied": 105,
   "total_simulated": 0
 }
