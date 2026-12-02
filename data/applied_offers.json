@@ -8307,9 +8307,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-02T12:08:10.192589+00:00"
+    },
+    "6dd988bb239a6716": {
+      "title": "Ingénieur méthodes - BTP",
+      "company": "VINCI Construction",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-btp-at-vinci-construction-4497651222",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-btp-at-vinci-construction-4497651222",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Ingénieur méthodes"
+      ],
+      "first_seen": "2026-12-02T18:07:56.826734+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T18:07:56.826734+00:00"
+    },
+    "8ef91759447ea7a3": {
+      "title": "NARSA recrute 103 techniciens, ingénieurs et administrateurs, candidatures jusqu’au 11 décembre",
+      "company": "NARSA",
+      "url": "https://joblia.ma/actualites/concours-narsa-2026-103-postes",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 68,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-02T18:08:01.982928+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T18:08:01.982928+00:00"
     }
   },
-  "last_updated": "2026-12-02T12:08:10.192589+00:00",
+  "last_updated": "2026-12-02T18:08:01.982928+00:00",
   "total_applied": 106,
   "total_simulated": 0
 }
