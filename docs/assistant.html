@@ -1,15 +1,14 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Espace Houda · Hdar m3a l-Agent &amp; Feedback</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2309090b'/><text x='50' y='64' font-family='sans-serif' font-size='44' font-weight='900' fill='%2306b6d4' text-anchor='middle'>HT</text></svg>">
+  <title>Espace Houda · Agent Carrière &amp; Feedback</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2318181b'/><text x='50' y='64' font-family='sans-serif' font-size='42' font-weight='700' fill='%23ffffff' text-anchor='middle'>HT</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css?v=3.2">
-  <link rel="stylesheet" href="css/assistant.css?v=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/assistant.css?v=2.0">
 </head>
 <body class="assistant-page">
 
@@ -19,22 +18,25 @@
         <div class="assistant-avatar">HT</div>
         <div>
           <span class="assistant-brand-title">Agent Carrière · Houda Tazi</span>
-          <span class="assistant-brand-sub"><span class="status-dot"></span> En ligne · Darija &amp; Français</span>
+          <span class="assistant-brand-sub">Génie Industriel · Darija &amp; Français</span>
         </div>
       </a>
-      <a href="index.html" class="back-link">← Retour Dashboard</a>
+      <a href="index.html" class="back-link">
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+        </svg>
+        <span>Dashboard</span>
+      </a>
     </div>
   </header>
 
   <main class="assistant-main">
 
-    <!-- Darija Explanation Banner -->
     <section class="darija-banner" aria-label="Explication en Darija">
-      <span class="darija-badge">🇲🇦 Espace Personnel dyal Houda (Darija)</span>
-      <h1>Chno hiya had l-blassa? (Ach katdir hna?)</h1>
+      <h1>Chno hiya had l-blassa? (Espace dyal Houda)</h1>
       <p>
-        Merhba bik a Houda! Had l-blassa dyalek bach <strong>tehder m3a l-Agent IA</strong> li kayqelleb lik 3la l-khedma kolla nhar f Génie Industriel.
-        Ay haja bghiti tsewli 3liha wla tbeddliha f les offres li kaywslouk f l-email, ktebha hna — l-Agent kayjawbek daba w kolchi kaywessel automatiquement!
+        Merhba bik a Houda. Had l-blassa dyalek bach tehder m3a l-Agent li kayqelleb lik 3la l-khedma kolla nhar f Génie Industriel.
+        Ay haja bghiti tsewli 3liha wla tbeddliha f les offres li kaywslouk f l-email, ktebha hna — l-Agent kayjawbek directement w kolchi kaywessel automatiquement.
       </p>
       <div class="darija-examples">
         <div class="darija-example-item">
@@ -52,29 +54,40 @@
       </div>
     </section>
 
-    <!-- Chat Interface -->
-    <section class="chat-card" aria-label="Chat avec l'Agent Carrière">
+    <section class="chat-card" aria-label="Discussion avec l'Agent">
       <div id="chat-messages" class="chat-messages"></div>
 
       <div class="quick-chips" aria-label="Questions rapides">
-        <button type="button" class="chip-btn" data-category="Question Entretien" data-prompt="Kifach n-préparer l-entretien f Génie Industriel?">🎤 Préparation entretien</button>
-        <button type="button" class="chip-btn" data-category="Changement Critères" data-prompt="Bghit n-beddel l-mdina wla les postes li katqelleb 3lihom">📍 Beddel l-mdina / poste</button>
-        <button type="button" class="chip-btn" data-category="Feedback Offres" data-prompt="Had l-offres dyal l-youm ma mnasbinch bzzaf">👎 Offres ma mnasbinch</button>
-        <button type="button" class="chip-btn" data-category="Question CV / Lettre" data-prompt="Bghit n-sewel 3la l-CV wla lettre de motivation">📄 Sewel 3la CV / Lettre</button>
+        <button type="button" class="chip-btn" data-category="Question Entretien" data-prompt="Kifach n-préparer l-entretien f Génie Industriel?">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+          <span>Préparation entretien</span>
+        </button>
+        <button type="button" class="chip-btn" data-category="Changement Critères" data-prompt="Bghit n-beddel l-mdina wla les postes li katqelleb 3lihom">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Beddel l-mdina / poste</span>
+        </button>
+        <button type="button" class="chip-btn" data-category="Feedback Offres" data-prompt="Had l-offres dyal l-youm ma mnasbinch bzzaf">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
+          <span>Offres ma mnasbinch</span>
+        </button>
+        <button type="button" class="chip-btn" data-category="Question CV / Lettre" data-prompt="Bghit n-sewel 3la l-CV wla lettre de motivation">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>Sewel 3la CV / Lettre</span>
+        </button>
       </div>
 
       <form id="chat-form" class="chat-composer">
         <div class="composer-top">
           <label>
             <select id="category-select" class="category-select" aria-label="Catégorie du message">
-              <option value="Question Générale">💬 Sou2al (Question)</option>
-              <option value="Feedback Offres">⭐ Ra2yi f l-offres (Feedback)</option>
-              <option value="Changement Critères">📍 Beddel mdina / poste</option>
-              <option value="Question Entretien">🎤 Préparation entretien</option>
-              <option value="Question CV / Lettre">📄 CV / Lettre</option>
+              <option value="Question Générale">Sou2al (Question)</option>
+              <option value="Feedback Offres">Ra2yi f l-offres (Feedback)</option>
+              <option value="Changement Critères">Beddel mdina / poste</option>
+              <option value="Question Entretien">Préparation entretien</option>
+              <option value="Question CV / Lettre">CV / Lettre</option>
             </select>
           </label>
-          <span id="sync-status" class="sync-status">🔒 Prêt · Connecté automatiquement</span>
+          <span id="sync-status" class="sync-status">Prêt à enregistrer</span>
         </div>
 
         <div class="composer-input-row">
@@ -82,16 +95,21 @@
             id="message-input"
             class="composer-textarea"
             rows="2"
-            placeholder="Kteb hna b Darija wla b Français... (ex: Bghit offres kter f Casa / Kifach n-jawb f entretien?)"
+            placeholder="Kteb hna b Darija wla b Français..."
             required
           ></textarea>
-          <button type="submit" class="send-btn">Sift (Envoyer) →</button>
+          <button type="submit" class="send-btn">
+            <span>Sift</span>
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </button>
         </div>
       </form>
     </section>
 
   </main>
 
-  <script src="js/assistant.js?v=1.0"></script>
+  <script src="js/assistant.js?v=2.0"></script>
 </body>
 </html>
