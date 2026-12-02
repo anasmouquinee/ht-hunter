@@ -1,18 +1,18 @@
 /**
- * Google Apps Script — Email Open-Tracking Pixel & Houda Feedback Receiver
+ * Google Apps Script — Email Open-Tracking Pixel & Darija AI Career Agent (Gemini)
  *
- * Setup (takes ~1 minute):
- * 1. Create a new Google Sheet (e.g., "Email Open Tracker - Houda Tazi").
- * 2. Go to Extensions > Apps Script.
- * 3. Paste this entire script and save.
- * 4. (Optional) Fill in TELEGRAM_BOT_TOKEN & TELEGRAM_CHAT_ID or DISCORD_WEBHOOK_URL below
- *    to receive instant alerts when a recruiter opens an email or Houda sends feedback.
- * 5. Click Deploy > Manage deployments > Edit (or New deployment > Web app).
- *    - Execute as: "Me"
- *    - Who has access: "Anyone"
- * 6. Copy the Web App URL and add it as TRACKING_PIXEL_URL in your .env and GitHub Secrets.
+ * Setup:
+ * 1. Open your Google Sheet > Extensions > Apps Script.
+ * 2. Paste this entire script and save (Ctrl+S).
+ * 3. Fill in GEMINI_API_KEY below (from https://aistudio.google.com/apikey) so Houda
+ *    gets instant smart Darija/French AI answers while her message is logged to the Sheet.
+ * 4. (Optional) Fill in TELEGRAM_BOT_TOKEN & TELEGRAM_CHAT_ID or DISCORD_WEBHOOK_URL
+ *    to receive instant alerts when a recruiter opens an email or Houda sends a message.
+ * 5. Click Deploy > Manage deployments > Edit (✏️) > Version: "New version" > Deploy
+ *    (Execute as: "Me", Who has access: "Anyone").
  */
 
+const GEMINI_API_KEY = "";
 const TELEGRAM_BOT_TOKEN = "";
 const TELEGRAM_CHAT_ID = "";
 const DISCORD_WEBHOOK_URL = "";
@@ -59,6 +59,83 @@ function handleFeedback(params) {
   notifyChannels(alertText);
 }
 
+function fallbackReply(userMessage, category) {
+  const l = (userMessage || "").toLowerCase();
+  if (l.includes("entretien") || l.includes("prepar")) {
+    return "💡 Rakkzi 3la l-PFE dyalek f LEONI Berrechid (efficience ligne LAD MERGE P2JO PPL), SEWS Cabind o OCP + outils Lean (5S, SMED, VSM, AMDEC).\n✅ L-message dyalek t-sajjel o ghadi n-3awnouk kter!";
+  }
+  if (l.includes("mdina") || l.includes("beddel") || l.includes("casa") || l.includes("tanger")) {
+    return "📍 Wakhha a Houda! Sjelna talabek bach n-beddlou l-mdoun/postes f l-prochaine veille.\n✅ T-sajjel automatiquement!";
+  }
+  if (category === "Feedback Offres" || l.includes("mnasb")) {
+    return "🙏 Chokran 3la l-feedback dyalek a Houda! Sjelna had l-molahada bach n-hsennou l-offres l-jayin.";
+  }
+  return "✅ Chokran a Houda! L-message dyalek t-sajjel o wsel automatiquement.";
+}
+
+function askGemini(userMessage, category) {
+  if (!GEMINI_API_KEY) {
+    return fallbackReply(userMessage, category);
+  }
+
+  const systemPrompt =
+    "You are Houda Tazi's personal Career AI Assistant. " +
+    "Profile: Houda Tazi, Ingénieure d'État en Génie Industriel (ENSA El Jadida, 2026, mention Bien). " +
+    "Experience: PFE at LEONI Berrechid (amelioration efficience ligne LAD MERGE P2JO PPL), SEWS Cabind Maroc (productivité), OCP El Jadida (bilan matière & goulots). " +
+    "Skills: Lean Manufacturing, 5S, SMED, VSM, Kaizen, Supply Chain, Qualité, AMDEC, MSP, IBM ILOG CPLEX, Arena, Python, Excel VBA. " +
+    "Reply in warm, clear Moroccan Darija (Latin script, mixed naturally with French industrial terms). " +
+    "Keep your answer concise (3 to 6 lines), practical, and helpful. " +
+    "End with a short confirmation that her message was saved for the team (e.g., '✅ L-message dyalek t-sajjel!').";
+
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const payload = {
+    system_instruction: { parts: [{ text: systemPrompt }] },
+    contents: [
+      {
+        role: "user",
+        parts: [{ text: `[Catégorie: ${category || "Générale"}] ${userMessage}` }],
+      },
+    ],
+    generationConfig: {
+      temperature: 0.6,
+      maxOutputTokens: 350,
+    },
+  };
+
+  try {
+    const res = UrlFetchApp.fetch(url, {
+      method: "post",
+      contentType: "application/json",
+      payload: JSON.stringify(payload),
+      muteHttpExceptions: true,
+    });
+    if (res.getResponseCode() === 200) {
+      const data = JSON.parse(res.getContentText());
+      const text =
+        data &&
+        data.candidates &&
+        data.candidates[0] &&
+        data.candidates[0].content &&
+        data.candidates[0].content.parts &&
+        data.candidates[0].content.parts[0] &&
+        data.candidates[0].content.parts[0].text;
+      if (text) {
+        return text.trim();
+      }
+    }
+  } catch (err) {
+    Logger.log("Gemini error: " + err);
+  }
+
+  return fallbackReply(userMessage, category);
+}
+
+function submitFeedbackFromUi(category, message, context) {
+  handleFeedback({ category: category, message: message, context: context });
+  const reply = askGemini(message, category);
+  return { ok: true, reply: reply };
+}
+
 function handleTrackingPixel(params) {
   const company = params.company || "Inconnue";
   const title = params.title || "Offre";
@@ -81,7 +158,6 @@ function handleTrackingPixel(params) {
 }
 
 function buildAssistantHtml() {
-  const selfUrl = ScriptApp.getService().getUrl() || "";
   return `<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -95,8 +171,8 @@ function buildAssistantHtml() {
     .banner h1{margin:0 0 6px;font-size:19px}
     .banner p{margin:0;font-size:14px;line-height:1.6;color:#e4e4e7}
     .card{background:#121215;border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden}
-    .msgs{padding:16px;display:flex;flex-direction:column;gap:10px;max-height:380px;overflow-y:auto}
-    .msg{padding:10px 14px;border-radius:12px;font-size:14px;line-height:1.5;max-width:85%;white-space:pre-line}
+    .msgs{padding:16px;display:flex;flex-direction:column;gap:10px;max-height:420px;overflow-y:auto}
+    .msg{padding:10px 14px;border-radius:12px;font-size:14px;line-height:1.55;max-width:85%;white-space:pre-line}
     .agent{background:#18181b;border:1px solid rgba(255,255,255,.1);align-self:flex-start}
     .user{background:linear-gradient(135deg,#0284c7,#0d9488);align-self:flex-end}
     .chips{padding:10px 14px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:6px}
@@ -140,23 +216,26 @@ function buildAssistantHtml() {
     </div>
   </div>
   <script>
-    const ENDPOINT = ${JSON.stringify(selfUrl)};
     const msgs = document.getElementById("msgs"), f = document.getElementById("f"), inp = document.getElementById("inp"), cat = document.getElementById("cat"), st = document.getElementById("st");
-    function add(cls, txt){const d=document.createElement("div");d.className="msg "+cls;d.textContent=txt;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+    function add(cls, txt){const d=document.createElement("div");d.className="msg "+cls;d.textContent=txt;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;}
     add("agent","Salam Houda! 👋 Ana l-Agent dyalek dyal l-khedma. Sewlini 3la ay entretien, charika, wla 3tini ra2yek f l-offres b Darija wla b Français!");
     function send(txt){
       const t=txt.trim(); if(!t) return;
-      add("user",t); inp.value=""; st.textContent="⏳ Envoi...";
-      const q=new URLSearchParams({action:"feedback",category:cat.value,message:t,context:"Email Digest Assistant"});
-      fetch(ENDPOINT+"?"+q.toString(),{mode:"no-cors"}).then(()=>{st.textContent="✅ T-sajjel o wsel!";});
-      setTimeout(()=>{
-        const l=t.toLowerCase();
-        if(l.includes("entretien")||l.includes("prepar")) add("agent","💡 Rakkzi 3la l-PFE dyalek f LEONI Berrechid (efficience ligne LAD MERGE P2JO PPL), SEWS Cabind o OCP + outils Lean (5S, SMED, VSM, AMDEC). Sjelna talabek!");
-        else if(l.includes("mdina")||l.includes("beddel")||l.includes("casa")||l.includes("tanger")) add("agent","📍 Wakhha a Houda! Sjelna talabek bach n-beddlou l-mdoun/postes f l-prochaine veille!");
-        else add("agent","✅ Chokran a Houda! L-message dyalek t-sajjel o wsel automatiquement.");
-      },400);
+      add("user",t); inp.value=""; st.textContent="🤖 L-Agent kayfeker...";
+      const typing=add("agent","⏳ Kaykteb l-jawab...");
+      google.script.run
+        .withSuccessHandler(function(res){
+          typing.textContent=(res && res.reply) ? res.reply : "✅ T-sajjel!";
+          st.textContent="✅ T-sajjel o wsel!";
+        })
+        .withFailureHandler(function(){
+          typing.textContent="✅ Chokran a Houda! L-message dyalek t-sajjel.";
+          st.textContent="✅ T-sajjel!";
+        })
+        .submitFeedbackFromUi(cat.value, t, "Email Digest Assistant");
     }
     f.addEventListener("submit",e=>{e.preventDefault();send(inp.value);});
+    inp.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();send(inp.value);}});
     document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{cat.value=b.dataset.cat;send(b.dataset.txt);}));
   </script>
 </body>
@@ -173,7 +252,8 @@ function doGet(e) {
     }
     if (params.action === "feedback") {
       handleFeedback(params);
-      return ContentService.createTextOutput(JSON.stringify({ ok: true }))
+      const reply = askGemini(params.message || "", params.category || "");
+      return ContentService.createTextOutput(JSON.stringify({ ok: true, reply: reply }))
         .setMimeType(ContentService.MimeType.JSON);
     }
     handleTrackingPixel(params);
