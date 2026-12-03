@@ -8396,9 +8396,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-03T06:08:11.144197+00:00"
+    },
+    "6c76f1e4875bdc19": {
+      "title": "Responsable de stock et approvisionnement",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10502355/Responsable-de-stock-et-approvisionnement.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-03T12:07:27.956290+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-03T12:07:27.956290+00:00"
     }
   },
-  "last_updated": "2026-12-03T06:08:11.144197+00:00",
+  "last_updated": "2026-12-03T12:07:27.956290+00:00",
   "total_applied": 106,
   "total_simulated": 0
 }
