@@ -8418,9 +8418,34 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-03T12:07:27.956290+00:00"
+    },
+    "64370b4e15b40938": {
+      "title": "chargé d'approvisionnement et suivi facturation",
+      "company": "GSM AL MAGHRIB",
+      "url": "https://www.rekrute.com/offre-emploi-charge-dapprovisionnement-et-suivi-facturation-recrutement-gsm-al-maghrib-casablanca-189277.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Supply chain",
+        "Logistique",
+        "Gestion des stocks",
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-03T18:08:23.944895+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-03T18:08:23.944895+00:00"
     }
   },
-  "last_updated": "2026-12-03T12:07:27.956290+00:00",
+  "last_updated": "2026-12-03T18:08:23.944895+00:00",
   "total_applied": 106,
   "total_simulated": 0
 }
