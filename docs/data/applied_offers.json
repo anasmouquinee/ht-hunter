@@ -8351,9 +8351,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-02T18:08:01.982928+00:00"
+    },
+    "067d19e72645e5f7": {
+      "title": "Consultant Senior Supply Chain & Business Process H/F",
+      "company": "Consort Group",
+      "url": "https://ma.linkedin.com/jobs/view/consultant-senior-supply-chain-business-process-h-f-at-consort-group-4497103076",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/consultant-senior-supply-chain-business-process-h-f-at-consort-group-4497103076",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-12-03T06:08:08.322370+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-03T06:08:08.322370+00:00"
+    },
+    "b3815ec20393cf0a": {
+      "title": "Assistante Facturation & Gestion des Stocks",
+      "company": "HR SKILLS MAROC",
+      "url": "https://ma.talent.com/view?id=632978273678794382",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 68,
+      "matched_skills": [
+        "Logistique",
+        "Gestion des stocks"
+      ],
+      "first_seen": "2026-12-03T06:08:11.144197+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-03T06:08:11.144197+00:00"
     }
   },
-  "last_updated": "2026-12-02T18:08:01.982928+00:00",
+  "last_updated": "2026-12-03T06:08:11.144197+00:00",
   "total_applied": 106,
   "total_simulated": 0
 }
