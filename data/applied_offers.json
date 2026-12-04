@@ -8443,9 +8443,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-03T18:08:23.944895+00:00"
+    },
+    "b2ee189cb82bff0e": {
+      "title": "Chargé(e) de Suivi de la Qualité d’Accueil et de l’Information Réseau",
+      "company": "CIH BANK",
+      "url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-de-suivi-de-la-qualit%C3%A9-d%E2%80%99accueil-et-de-l%E2%80%99information-r%C3%A9seau-at-cih-bank-4495930732",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@cihbank.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-de-suivi-de-la-qualit%C3%A9-d%E2%80%99accueil-et-de-l%E2%80%99information-r%C3%A9seau-at-cih-bank-4495930732",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-04T00:09:02.780604+00:00",
+      "applied": true,
+      "applied_at": "2026-12-04T00:09:02.780604+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T00:09:02.780604+00:00"
     }
   },
-  "last_updated": "2026-12-03T18:08:23.944895+00:00",
-  "total_applied": 106,
+  "last_updated": "2026-12-04T00:09:02.780604+00:00",
+  "total_applied": 107,
   "total_simulated": 0
 }
