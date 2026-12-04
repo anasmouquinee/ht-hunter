@@ -8465,9 +8465,35 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-04T00:09:02.780604+00:00"
+    },
+    "29e7a850bea3ed86": {
+      "title": "Industrialisation Engineer",
+      "company": "Harmattan AI",
+      "url": "https://ma.linkedin.com/jobs/view/industrialisation-engineer-at-harmattan-ai-4498299035",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/industrialisation-engineer-at-harmattan-ai-4498299035",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 83,
+      "matched_skills": [
+        "Industrialisation",
+        "Continuous improvement",
+        "Lean manufacturing",
+        "Odoo",
+        "Erp"
+      ],
+      "first_seen": "2026-12-04T06:07:26.740220+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T06:07:26.740220+00:00"
     }
   },
-  "last_updated": "2026-12-04T00:09:02.780604+00:00",
+  "last_updated": "2026-12-04T06:07:26.740220+00:00",
   "total_applied": 107,
   "total_simulated": 0
 }
