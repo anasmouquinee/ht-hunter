@@ -4068,12 +4068,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:20.724418+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:33.865641+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:51.844213+00:00"
+      "notified_at": "2026-12-04T18:13:33.865641+00:00"
     },
     "28f01ad43acabf82": {
       "title": "Yura Corporation recrute des Ingénieurs Production",
@@ -4092,12 +4092,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:20.727160+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:36.801518+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:51.849078+00:00"
+      "notified_at": "2026-12-04T18:13:36.801518+00:00"
     },
     "dc749e02e25df4e4": {
       "title": "Safran recrute des Ingénieurs Qualité et Méthode",
@@ -4140,12 +4140,12 @@
         "Résolution de problèmes"
       ],
       "first_seen": "2026-11-25T00:17:23.463394+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:39.737318+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:51.858653+00:00"
+      "notified_at": "2026-12-04T18:13:39.737318+00:00"
     },
     "3933bfd43df87a62": {
       "title": "ARaymond recrute 10 profils en ingénierie, logistique et maintenance à Casablanca en CDI",
@@ -4251,12 +4251,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:34.617263+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:42.645895+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.494923+00:00"
+      "notified_at": "2026-12-04T18:13:42.645895+00:00"
     },
     "ebaffcbc4b9ee641": {
       "title": "Ingénieurs et experts IT: Akkodis recrute 5 profils à Casablanca et Tanger",
@@ -4276,12 +4276,12 @@
         "Automatisme"
       ],
       "first_seen": "2026-11-25T00:17:34.620395+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:45.636217+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.499824+00:00"
+      "notified_at": "2026-12-04T18:13:45.636217+00:00"
     },
     "e4b8e015d62822bc": {
       "title": "Techniciens et ingénieurs recherchés par Akkodis",
@@ -4299,12 +4299,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:34.623566+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:48.644824+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.504619+00:00"
+      "notified_at": "2026-12-04T18:13:48.644824+00:00"
     },
     "5e1f64adc00d9276": {
       "title": "Nouvelle opportunité chez Ciments du Maroc pour ingénieurs juniors",
@@ -4325,12 +4325,12 @@
         "Résolution de problèmes"
       ],
       "first_seen": "2026-11-25T00:17:37.146978+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:51.565949+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.509384+00:00"
+      "notified_at": "2026-12-04T18:13:51.565949+00:00"
     },
     "29d60bf3763f199a": {
       "title": "CAPEP recrute des ingénieurs génie civil débutants",
@@ -4348,12 +4348,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:37.150448+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:56.142250+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.514162+00:00"
+      "notified_at": "2026-12-04T18:13:56.142250+00:00"
     },
     "b1fe68a5af1a237e": {
       "title": "Trois postes d’ingénieurs à pourvoir chez Xiezhong International",
@@ -4373,12 +4373,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:37.153489+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:58.987370+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.518969+00:00"
+      "notified_at": "2026-12-04T18:13:58.987370+00:00"
     },
     "c96c3e783ed27e9d": {
       "title": "Aerotechnic Industries recrute des Ingénieurs Production",
@@ -4395,12 +4395,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:37.156524+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:01.804251+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.523763+00:00"
+      "notified_at": "2026-12-04T18:14:01.804251+00:00"
     },
     "097ba83e1ed54538": {
       "title": "Capgemini Engineering recrute des Ingénieurs Maintenance",
@@ -4420,12 +4420,12 @@
         "Résolution de problèmes"
       ],
       "first_seen": "2026-11-25T00:17:37.159600+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:04.997433+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.528520+00:00"
+      "notified_at": "2026-12-04T18:14:04.997433+00:00"
     },
     "ab87f517386ba9e8": {
       "title": "Ingénieurs automobile – Bertrandt recrute dès maintenant",
@@ -4603,12 +4603,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:46.694812+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:08.252711+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:14:57.547375+00:00"
+      "notified_at": "2026-12-04T18:14:08.252711+00:00"
     },
     "e51aba3f13f45ba4": {
       "title": "Emploi ingénieur industriel: participez à la transition énergétique chez TotalEnergies",
@@ -4673,12 +4673,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:17:52.024433+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:11.752022+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:02.891463+00:00"
+      "notified_at": "2026-12-04T18:14:11.752022+00:00"
     },
     "bdc6fedcfe601168": {
       "title": "7 offres d’emploi chez Mecachrome à Tanger en supply chain, qualité et production",
@@ -4809,12 +4809,12 @@
         "Automatisme"
       ],
       "first_seen": "2026-11-25T00:18:11.191129+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:17.050775+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.537147+00:00"
+      "notified_at": "2026-12-04T18:14:17.050775+00:00"
     },
     "b9dd9c4c03d1f1c1": {
       "title": "Ingénieurs ferroviaires: SEGULA Technologies recrute à Casablanca",
@@ -4858,12 +4858,12 @@
         "Résolution de problèmes"
       ],
       "first_seen": "2026-11-25T00:18:14.327375+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:19.987639+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.541937+00:00"
+      "notified_at": "2026-12-04T18:14:19.987639+00:00"
     },
     "e0b414f448e77fd1": {
       "title": "Alten recrute des ingénieurs de différentes spécialités",
@@ -4882,12 +4882,12 @@
         "Logistique"
       ],
       "first_seen": "2026-11-25T00:18:14.330645+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:22.972880+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.546673+00:00"
+      "notified_at": "2026-12-04T18:14:22.972880+00:00"
     },
     "0291f48daa5c869c": {
       "title": "Bertrandt recrute des Ingénieurs Chimistes automobile expérimentés",
@@ -4907,12 +4907,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:18:14.333885+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-04T18:14:27.014744+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.551461+00:00"
+      "notified_at": "2026-12-04T18:14:27.014744+00:00"
     },
     "b2802a739d4e8a13": {
       "title": "CAPEP recrute des ingénieurs débutants pour des postes d’Acheteurs",
@@ -4936,7 +4936,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.556370+00:00"
+      "notified_at": "2026-12-04T18:14:27.020366+00:00"
     },
     "d540b3afa3062d60": {
       "title": "Voltaira Group Propose des Opportunités dans Le Secteur Automobile et Logistique",
@@ -5005,7 +5005,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.565938+00:00"
+      "notified_at": "2026-12-04T18:14:27.025941+00:00"
     },
     "48b4ef5ff2349b58": {
       "title": "Alten recrute des Ingénieurs Informatique Débutants",
@@ -5027,7 +5027,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.570704+00:00"
+      "notified_at": "2026-12-04T18:14:27.031338+00:00"
     },
     "e58af7689fd02d7e": {
       "title": "6 offres d’emploi chez Ask Advisory en ingénierie, qualité, logistique, retail et loisirs",
@@ -5074,7 +5074,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:05.575578+00:00"
+      "notified_at": "2026-12-04T18:14:27.036829+00:00"
     },
     "c915beac0ce3bdf2": {
       "title": "JIBAL embauche 2 profils expérimentés en supply chain et marketing à Casablanca",
@@ -5367,7 +5367,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.369954+00:00"
+      "notified_at": "2026-12-04T18:14:27.042393+00:00"
     },
     "4efe2f8f38ea8291": {
       "title": "Lear Corporation renforce ses équipes qualité et ingénierie avec 18 postes au Maroc",
@@ -5413,7 +5413,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.379936+00:00"
+      "notified_at": "2026-12-04T18:14:27.047810+00:00"
     },
     "1d235c6debffddeb": {
       "title": "SNEP recrute des profils expérimentés en Supply Chain, Finance et Maintenance",
@@ -5525,7 +5525,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.389836+00:00"
+      "notified_at": "2026-12-04T18:14:27.053192+00:00"
     },
     "e17476c67b26f8ee": {
       "title": "Concours Ministère du Transport et de la Logistique 2026 (40 Postes)",
@@ -5770,7 +5770,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.394950+00:00"
+      "notified_at": "2026-12-04T18:14:32.803571+00:00"
     },
     "279169f713ac76e6": {
       "title": "SEBN Maroc renforce ses équipes informatiques avec des techniciens IT à Bouknadel",
@@ -5816,7 +5816,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.400034+00:00"
+      "notified_at": "2026-12-04T18:14:35.509138+00:00"
     },
     "663fd3db66cf6125": {
       "title": "Offres d’emploi chez Orange Maroc pour deux ingénieurs formateurs",
@@ -5839,7 +5839,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.405042+00:00"
+      "notified_at": "2026-12-04T18:14:35.514941+00:00"
     },
     "5f51a55cd6ce5c28": {
       "title": "Concours de Recrutement PORTNET 2024 (2 Ingénieurs Etude et Développement)",
@@ -5863,7 +5863,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.410216+00:00"
+      "notified_at": "2026-12-04T18:14:35.520511+00:00"
     },
     "2221d5a28a69c36a": {
       "title": "SNTL recrute: 5 postes ouverts pour des Ingénieurs et Chargés de Gestion",
@@ -5930,7 +5930,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.415390+00:00"
+      "notified_at": "2026-12-04T18:14:35.525952+00:00"
     },
     "2ce3f80746281f54": {
       "title": "Ingénieurs et Chargés d’Affaires recherchés chez EM ENERGIE",
@@ -5953,7 +5953,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.420417+00:00"
+      "notified_at": "2026-12-04T18:14:35.533707+00:00"
     },
     "822e8617b0e0dc8e": {
       "title": "NGE recrute en Urgence: Acheteur Matériel et Ingénieur Travaux",
@@ -5997,7 +5997,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.425396+00:00"
+      "notified_at": "2026-12-04T18:14:35.541392+00:00"
     },
     "b7b2993420988689": {
       "title": "CIMAT vous ouvre ses portes: offres pour jeunes ingénieurs à pourvoir",
@@ -6020,7 +6020,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.430354+00:00"
+      "notified_at": "2026-12-04T18:14:35.548488+00:00"
     },
     "31e765da98a5d0b0": {
       "title": "Concours de Recrutement PORTNET 2025 (2 Ingénieurs Etude et Développement)",
@@ -6042,7 +6042,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.435277+00:00"
+      "notified_at": "2026-12-04T18:14:35.554196+00:00"
     },
     "b13f8ce316d20242": {
       "title": "5 offres de stage ingénieur en réseaux et télécommunications chez BTechnologie à Rabat",
@@ -6064,7 +6064,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.440114+00:00"
+      "notified_at": "2026-12-04T18:14:35.559454+00:00"
     },
     "2165b318d6e8843c": {
       "title": "Procangr ouvre plusieurs postes d’Ingénieurs à Benguerir et Khouribga",
@@ -6086,7 +6086,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.444897+00:00"
+      "notified_at": "2026-12-04T18:14:35.570037+00:00"
     },
     "637a2df374850a1d": {
       "title": "BTP Consulting recrute des ingénieurs et techniciens expérimentés",
@@ -6108,7 +6108,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-01T06:15:08.449711+00:00"
+      "notified_at": "2026-12-04T18:14:35.581176+00:00"
     },
     "b116c17b2ed9d79a": {
       "title": "Concours Ministère de l’Equipement et de l’Eau 2026 (48 Ingénieurs d’Etat)",
@@ -8513,9 +8513,283 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-04T12:07:27.974340+00:00"
+    },
+    "7f47a70658cb4b16": {
+      "title": "Responsable Planification & Ordonnancement",
+      "company": "ENI GROUP",
+      "url": "https://www.rekrute.com/offre-emploi-responsable-planification-ordonnancement-recrutement-eni-group-ain-harrouda-189310.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 83,
+      "matched_skills": [
+        "Supply chain",
+        "Logistique",
+        "Logistique industrielle",
+        "Ordonnancement",
+        "Planification"
+      ],
+      "first_seen": "2026-12-04T18:12:43.878289+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:12:43.878289+00:00"
+    },
+    "0def8e3d4bda82e8": {
+      "title": "Superviseur de Production",
+      "company": "ENI GROUP",
+      "url": "https://www.rekrute.com/offre-emploi-superviseur-de-production-recrutement-eni-group-ain-harrouda-189307.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Génie industriel"
+      ],
+      "first_seen": "2026-12-04T18:13:18.265479+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:13:18.265479+00:00"
+    },
+    "ed5b0850558467f4": {
+      "title": "Responsable Performance Technique",
+      "company": "Groupe Label'Vie - Carrefour",
+      "url": "https://www.rekrute.com/offre-emploi-responsable-performance-technique-recrutement-groupe-labelvie---carrefour-skhirat-189300.html",
+      "source": "rekrute",
+      "contact_email": "recrutement@labelvie.ma",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Génie industriel",
+        "Amélioration continue",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-04T18:13:21.964047+00:00",
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:21.964047+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:13:21.964047+00:00"
+    },
+    "477c1771de753c63": {
+      "title": "Chargé de planification",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10503170/chargé-de-planification.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Planification"
+      ],
+      "first_seen": "2026-12-04T18:13:24.966086+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:13:24.966086+00:00"
+    },
+    "577f933b944690c2": {
+      "title": "Ingénieur Technique FOD H/F",
+      "company": "Otis Elevator Co.",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-technique-fod-h-f-at-otis-elevator-co-4488684219",
+      "source": "linkedin_guest",
+      "contact_email": "careers@otis.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-technique-fod-h-f-at-otis-elevator-co-4488684219",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 75,
+      "matched_skills": [
+        "Planification",
+        "Qualité",
+        "Vba"
+      ],
+      "first_seen": "2026-12-04T18:13:27.998464+00:00",
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:27.998464+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:13:27.998464+00:00"
+    },
+    "04d00446036805f1": {
+      "title": "SEWS Maroc recrute des ingénieurs qualité en câblage automobile à Aïn Aouda en CDI",
+      "company": "SEWS Maroc",
+      "url": "https://www.dreamjob.ma/emploi/sews-maroc-recrute-des-ingenieurs-qualite-en-cablage-automobile-a-ain-aouda-en-cdi",
+      "source": "dreamjob",
+      "contact_email": "rabatcv@sews-e.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 98,
+      "matched_skills": [
+        "Qualité",
+        "Qrqc"
+      ],
+      "first_seen": "2026-12-04T18:13:30.961500+00:00",
+      "applied": true,
+      "applied_at": "2026-12-04T18:13:30.961500+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:13:30.961500+00:00"
+    },
+    "5f4f562c75f9191a": {
+      "title": "3 offres d’emploi chez Pfizer à El Jadida en qualité et logistique",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/3-offres-demploi-chez-pfizer-a-el-jadida-en-qualite-et-logistique",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Logistique",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-04T18:14:14.185766+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:14:14.185766+00:00"
+    },
+    "20dd106681482fa4": {
+      "title": "2 postes de chargé d’affaires fluides et superviseur qualité à pourvoir chez VENTEC",
+      "company": "VENTEC",
+      "url": "https://www.dreamjob.ma/emploi/2-postes-de-charge-daffaires-fluides-et-superviseur-qualite-a-pourvoir-chez-ventec",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-04T18:14:29.744287+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:14:29.744287+00:00"
+    },
+    "93cbb05adf613703": {
+      "title": "Qualité, maintenance et production: SEBN Maroc recrute 4 profils Bac et Bac+2 à Bouknadel",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/qualite-maintenance-et-production-sebn-maroc-recrute-4-profils-bac-et-bac2-a-bouknadel",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-04T18:14:32.797895+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:14:32.797895+00:00"
+    },
+    "6e812f6d2687a654": {
+      "title": "3 offres d’emploi chez Royal Air Maroc pour des ingénieurs IT à Casablanca",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/3-offres-demploi-chez-royal-air-maroc-pour-des-ingenieurs-it-a-casablanca",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 68,
+      "matched_skills": [
+        "Amélioration continue"
+      ],
+      "first_seen": "2026-12-04T18:14:35.503305+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:14:35.503305+00:00"
+    },
+    "3733ada11b5033be": {
+      "title": "Casablanca: Maghreb Steel recrute 4 profils en audit, process, fiabilité et automatisme",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/casablanca-maghreb-steel-recrute-4-profils-en-audit-process-fiabilite-et-automatisme",
+      "source": "dreamjob",
+      "contact_email": "recrutement@maghrebsteel.ma",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Automatisme"
+      ],
+      "first_seen": "2026-12-04T18:14:35.564752+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:14:35.564752+00:00"
+    },
+    "4e8a0be3abb88492": {
+      "title": "VINCI Construction embauche des ingénieurs travaux expérimentés en génie civil au Maroc",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/vinci-construction-embauche-des-ingenieurs-travaux-experimentes-en-genie-civil-au-maroc",
+      "source": "dreamjob",
+      "contact_email": "rihab.boutriq@vinci-construction.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-04T18:14:35.575844+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T18:14:35.575844+00:00"
     }
   },
-  "last_updated": "2026-12-04T12:07:27.974340+00:00",
-  "total_applied": 107,
+  "last_updated": "2026-12-04T18:14:35.581176+00:00",
+  "total_applied": 127,
   "total_simulated": 0
 }
