@@ -8810,9 +8810,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-05T00:08:33.992525+00:00"
+    },
+    "eb5dbc0337908005": {
+      "title": "Consultant Senior Supply Chain & Business Process H/F",
+      "company": "Consort Group",
+      "url": "https://ma.linkedin.com/jobs/view/consultant-senior-supply-chain-business-process-h-f-at-consort-group-4497114519",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/consultant-senior-supply-chain-business-process-h-f-at-consort-group-4497114519",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-12-05T06:06:45.662942+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T06:06:45.662942+00:00"
     }
   },
-  "last_updated": "2026-12-05T00:08:38.500783+00:00",
+  "last_updated": "2026-12-05T06:06:45.662942+00:00",
   "total_applied": 128,
   "total_simulated": 0
 }
