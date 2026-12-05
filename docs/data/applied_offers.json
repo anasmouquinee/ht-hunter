@@ -8759,12 +8759,12 @@
         "Automatisme"
       ],
       "first_seen": "2026-12-04T18:14:35.564752+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-05T00:08:38.500783+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.564752+00:00"
+      "notified_at": "2026-12-05T00:08:38.500783+00:00"
     },
     "4e8a0be3abb88492": {
       "title": "VINCI Construction embauche des ingénieurs travaux expérimentés en génie civil au Maroc",
@@ -8787,9 +8787,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-04T18:14:35.575844+00:00"
+    },
+    "2cecd40e06873377": {
+      "title": "** Recherche d’emploi – QHSE / Assurance Qualité",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10503297/Recherche-d’emploi-–-QHSE-Assurance-Qualité.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité",
+        "Assurance qualité"
+      ],
+      "first_seen": "2026-12-05T00:08:33.992525+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T00:08:33.992525+00:00"
     }
   },
-  "last_updated": "2026-12-04T18:14:35.581176+00:00",
-  "total_applied": 127,
+  "last_updated": "2026-12-05T00:08:38.500783+00:00",
+  "total_applied": 128,
   "total_simulated": 0
 }
