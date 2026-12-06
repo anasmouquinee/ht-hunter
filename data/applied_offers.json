@@ -8855,9 +8855,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-06T00:08:10.735470+00:00"
+    },
+    "e33d98aedefb09b1": {
+      "title": "Techncien Méthodes",
+      "company": "Howmet Aerospace",
+      "url": "https://ma.linkedin.com/jobs/view/techncien-m%C3%A9thodes-at-howmet-aerospace-4495440064",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/techncien-m%C3%A9thodes-at-howmet-aerospace-4495440064",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 88,
+      "matched_skills": [
+        "Logistique",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-06T06:07:17.830514+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-06T06:07:17.830514+00:00"
     }
   },
-  "last_updated": "2026-12-06T00:08:10.735470+00:00",
+  "last_updated": "2026-12-06T06:07:17.830514+00:00",
   "total_applied": 128,
   "total_simulated": 0
 }
