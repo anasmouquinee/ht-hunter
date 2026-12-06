@@ -8878,9 +8878,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-06T06:07:17.830514+00:00"
+    },
+    "d398c0272f2bece8": {
+      "title": "Operations Early Talent Leadership Development Program - 2027 Intake Pre-Registration",
+      "company": "Eaton",
+      "url": "https://ma.linkedin.com/jobs/view/operations-early-talent-leadership-development-program-2027-intake-pre-registration-at-eaton-4497191286",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/operations-early-talent-leadership-development-program-2027-intake-pre-registration-at-eaton-4497191286",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Continuous improvement"
+      ],
+      "first_seen": "2026-12-06T12:06:49.168508+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-06T12:06:49.168508+00:00"
     }
   },
-  "last_updated": "2026-12-06T06:07:17.830514+00:00",
+  "last_updated": "2026-12-06T12:06:49.168508+00:00",
   "total_applied": 128,
   "total_simulated": 0
 }
