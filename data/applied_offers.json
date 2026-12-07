@@ -8968,9 +8968,101 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-07T00:09:20.160163+00:00"
+    },
+    "6017abe8d268cdb0": {
+      "title": "Stage pré-embauche en inspection et contrôle",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10504195/Stage-pré-embauche-en-inspection-et-contrôle.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 70,
+      "matched_skills": [
+        "Logistique",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-07T12:07:11.494837+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:07:11.494837+00:00"
+    },
+    "50e381bc1f2b0cf3": {
+      "title": "Techniciens Qualité",
+      "company": "Manpower Agences",
+      "url": "https://www.rekrute.com/offre-emploi-techniciens-qualite-plusieurs-villes-recrutement-manpower-agences-casablanca-188378.html",
+      "source": "rekrute",
+      "contact_email": "recrutement@manpower-maroc.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 98,
+      "matched_skills": [
+        "Génie industriel",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-07T12:07:16.945500+00:00",
+      "applied": true,
+      "applied_at": "2026-12-07T12:07:16.945500+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:07:16.945500+00:00"
+    },
+    "30d7e4dabe100fcf": {
+      "title": "Responsable Performance Technique",
+      "company": "Groupe Label'Vie - Carrefour",
+      "url": "https://www.rekrute.com/offre-emploi-responsable-performance-technique-recrutement-groupe-labelvie---carrefour-sidi-maarouf-189300.html",
+      "source": "rekrute",
+      "contact_email": "recrutement@labelvie.ma",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Génie industriel",
+        "Amélioration continue",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-07T12:07:21.366653+00:00",
+      "applied": true,
+      "applied_at": "2026-12-07T12:07:21.366653+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:07:21.366653+00:00"
+    },
+    "95fa09bdfd6cca09": {
+      "title": "RESPONSABLE APPROVISIONNEMENT (H/F) à CASABLANCA",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10504146/RESPONSABLE-APPROVISIONNEMENT-(HF)-à-CASABLANCA.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-07T12:07:24.156638+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:07:24.156638+00:00"
     }
   },
-  "last_updated": "2026-12-07T00:09:20.160163+00:00",
-  "total_applied": 129,
+  "last_updated": "2026-12-07T12:07:24.156638+00:00",
+  "total_applied": 131,
   "total_simulated": 0
 }
