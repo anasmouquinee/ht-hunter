@@ -6103,12 +6103,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:19:47.193864+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T12:12:01.815892+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-08T00:21:03.116606+00:00"
+      "notified_at": "2026-12-08T12:12:01.815892+00:00"
     },
     "b116c17b2ed9d79a": {
       "title": "Concours Ministère de l’Equipement et de l’Eau 2026 (48 Ingénieurs d’Etat)",
@@ -9227,9 +9227,76 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-08T00:19:53.300975+00:00"
+    },
+    "077a6f994bb8fb76": {
+      "title": "Chargé(e) de Qualité",
+      "company": "Entreprise Partenaire (ReKrute)",
+      "url": "https://www.rekrute.com/offre-emploi-chargee-de-qualite-recrutement-confidentiel-mohammedia-189357.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Qualité",
+        "Management de la qualité"
+      ],
+      "first_seen": "2026-12-08T12:11:20.934355+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T12:11:20.934355+00:00"
+    },
+    "6b67a4aee5606074": {
+      "title": "Chargé des Achats Locaux et Économat",
+      "company": "Jardin Majorelle",
+      "url": "https://www.rekrute.com/offre-emploi-charge-des-achats-locaux-et-economat-recrutement-jardin-majorelle-marrakech-189368.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-08T12:11:55.404769+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T12:11:55.404769+00:00"
+    },
+    "2c37df4e6c93fc94": {
+      "title": "12 offres d’emploi chez Ingelec à Casablanca et Tétouan en achats, production et qualité",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/12-offres-demploi-chez-ingelec-a-casablanca-et-tetouan-en-achats-production-et-qualite",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-08T12:11:57.897495+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T12:11:57.897495+00:00"
     }
   },
-  "last_updated": "2026-12-08T00:21:03.116606+00:00",
-  "total_applied": 153,
+  "last_updated": "2026-12-08T12:12:01.815892+00:00",
+  "total_applied": 154,
   "total_simulated": 0
 }
