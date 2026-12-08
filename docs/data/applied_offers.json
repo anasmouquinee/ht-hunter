@@ -4931,12 +4931,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:18:14.337131+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:19:56.293014+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:27.020366+00:00"
+      "notified_at": "2026-12-08T00:19:56.293014+00:00"
     },
     "d540b3afa3062d60": {
       "title": "Voltaira Group Propose des Opportunités dans Le Secteur Automobile et Logistique",
@@ -5000,12 +5000,12 @@
         "Supply chain"
       ],
       "first_seen": "2026-11-25T00:18:20.397231+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:19:59.790597+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:27.025941+00:00"
+      "notified_at": "2026-12-08T00:19:59.790597+00:00"
     },
     "48b4ef5ff2349b58": {
       "title": "Alten recrute des Ingénieurs Informatique Débutants",
@@ -5022,12 +5022,12 @@
         "Supply chain"
       ],
       "first_seen": "2026-11-25T00:18:20.400605+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:02.647971+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:27.031338+00:00"
+      "notified_at": "2026-12-08T00:20:02.647971+00:00"
     },
     "e58af7689fd02d7e": {
       "title": "6 offres d’emploi chez Ask Advisory en ingénierie, qualité, logistique, retail et loisirs",
@@ -5069,12 +5069,12 @@
         "Automatisme"
       ],
       "first_seen": "2026-11-25T00:18:23.698106+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:09.670816+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:27.036829+00:00"
+      "notified_at": "2026-12-08T00:20:09.670816+00:00"
     },
     "c915beac0ce3bdf2": {
       "title": "JIBAL embauche 2 profils expérimentés en supply chain et marketing à Casablanca",
@@ -5362,12 +5362,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:18:51.378601+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:14.232007+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:27.042393+00:00"
+      "notified_at": "2026-12-08T00:20:14.232007+00:00"
     },
     "4efe2f8f38ea8291": {
       "title": "Lear Corporation renforce ses équipes qualité et ingénierie avec 18 postes au Maroc",
@@ -5408,12 +5408,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:18:53.780270+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:17.250924+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:27.047810+00:00"
+      "notified_at": "2026-12-08T00:20:17.250924+00:00"
     },
     "1d235c6debffddeb": {
       "title": "SNEP recrute des profils expérimentés en Supply Chain, Finance et Maintenance",
@@ -5520,12 +5520,12 @@
         "Approvisionnement"
       ],
       "first_seen": "2026-11-25T00:19:03.251011+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:20.280618+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:27.053192+00:00"
+      "notified_at": "2026-12-08T00:20:20.280618+00:00"
     },
     "e17476c67b26f8ee": {
       "title": "Concours Ministère du Transport et de la Logistique 2026 (40 Postes)",
@@ -5765,12 +5765,12 @@
         "Iso 9001"
       ],
       "first_seen": "2026-11-25T00:19:38.330416+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:23.245689+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:32.803571+00:00"
+      "notified_at": "2026-12-08T00:20:23.245689+00:00"
     },
     "279169f713ac76e6": {
       "title": "SEBN Maroc renforce ses équipes informatiques avec des techniciens IT à Bouknadel",
@@ -5811,12 +5811,12 @@
         "Chaîne de production"
       ],
       "first_seen": "2026-11-25T00:19:38.338016+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:26.367139+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.509138+00:00"
+      "notified_at": "2026-12-08T00:20:26.367139+00:00"
     },
     "663fd3db66cf6125": {
       "title": "Offres d’emploi chez Orange Maroc pour deux ingénieurs formateurs",
@@ -5834,12 +5834,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:19:38.341819+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:29.258202+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.514941+00:00"
+      "notified_at": "2026-12-08T00:20:29.258202+00:00"
     },
     "5f51a55cd6ce5c28": {
       "title": "Concours de Recrutement PORTNET 2024 (2 Ingénieurs Etude et Développement)",
@@ -5858,12 +5858,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:19:38.345689+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:32.070651+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.520511+00:00"
+      "notified_at": "2026-12-08T00:20:32.070651+00:00"
     },
     "2221d5a28a69c36a": {
       "title": "SNTL recrute: 5 postes ouverts pour des Ingénieurs et Chargés de Gestion",
@@ -5925,12 +5925,12 @@
         "Amélioration continue"
       ],
       "first_seen": "2026-11-25T00:19:44.874403+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:37.798595+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.525952+00:00"
+      "notified_at": "2026-12-08T00:20:37.798595+00:00"
     },
     "2ce3f80746281f54": {
       "title": "Ingénieurs et Chargés d’Affaires recherchés chez EM ENERGIE",
@@ -5948,12 +5948,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:19:44.878323+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:41.290840+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.533707+00:00"
+      "notified_at": "2026-12-08T00:20:41.290840+00:00"
     },
     "822e8617b0e0dc8e": {
       "title": "NGE recrute en Urgence: Acheteur Matériel et Ingénieur Travaux",
@@ -5992,12 +5992,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:19:47.174249+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:44.944065+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.541392+00:00"
+      "notified_at": "2026-12-08T00:20:44.944065+00:00"
     },
     "b7b2993420988689": {
       "title": "CIMAT vous ouvre ses portes: offres pour jeunes ingénieurs à pourvoir",
@@ -6015,12 +6015,12 @@
         "Résolution de problèmes"
       ],
       "first_seen": "2026-11-25T00:19:47.178175+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:47.891600+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.548488+00:00"
+      "notified_at": "2026-12-08T00:20:47.891600+00:00"
     },
     "31e765da98a5d0b0": {
       "title": "Concours de Recrutement PORTNET 2025 (2 Ingénieurs Etude et Développement)",
@@ -6037,12 +6037,12 @@
         "Logistique"
       ],
       "first_seen": "2026-11-25T00:19:47.182116+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:50.991449+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.554196+00:00"
+      "notified_at": "2026-12-08T00:20:50.991449+00:00"
     },
     "b13f8ce316d20242": {
       "title": "5 offres de stage ingénieur en réseaux et télécommunications chez BTechnologie à Rabat",
@@ -6059,12 +6059,12 @@
         "Qualité"
       ],
       "first_seen": "2026-11-25T00:19:47.185989+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:20:56.932348+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.559454+00:00"
+      "notified_at": "2026-12-08T00:20:56.932348+00:00"
     },
     "2165b318d6e8843c": {
       "title": "Procangr ouvre plusieurs postes d’Ingénieurs à Benguerir et Khouribga",
@@ -6081,12 +6081,12 @@
         "Automatisme"
       ],
       "first_seen": "2026-11-25T00:19:47.189880+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:21:00.093628+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.570037+00:00"
+      "notified_at": "2026-12-08T00:21:00.093628+00:00"
     },
     "637a2df374850a1d": {
       "title": "BTP Consulting recrute des ingénieurs et techniciens expérimentés",
@@ -6108,7 +6108,7 @@
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.581176+00:00"
+      "notified_at": "2026-12-08T00:21:03.116606+00:00"
     },
     "b116c17b2ed9d79a": {
       "title": "Concours Ministère de l’Equipement et de l’Eau 2026 (48 Ingénieurs d’Etat)",
@@ -8781,12 +8781,12 @@
         "Qualité"
       ],
       "first_seen": "2026-12-04T18:14:35.575844+00:00",
-      "applied": false,
-      "applied_at": null,
+      "applied": true,
+      "applied_at": "2026-12-08T00:21:03.110645+00:00",
       "simulated": false,
       "simulated_at": null,
       "notified": true,
-      "notified_at": "2026-12-04T18:14:35.575844+00:00"
+      "notified_at": "2026-12-08T00:21:03.110645+00:00"
     },
     "2cecd40e06873377": {
       "title": "** Recherche d’emploi – QHSE / Assurance Qualité",
@@ -9183,9 +9183,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-07T18:07:23.049474+00:00"
+    },
+    "c566c6e398604de0": {
+      "title": "HellermannTyton embauche 8 profils en qualité, ingénierie, production et vente à Tanger Automotive City",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/hellermanntyton-embauche-8-profils-en-qualite-ingenierie-production-et-vente-a-tanger-automotive-city",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 83,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-08T00:19:50.204553+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T00:19:50.204553+00:00"
+    },
+    "943e238698c3108a": {
+      "title": "Yazaki lance une campagne de recrutement de 3 profils en achats, maintenance et logistique",
+      "company": "Yazaki",
+      "url": "https://www.dreamjob.ma/emploi/yazaki-lance-une-campagne-de-recrutement-de-3-profils-en-achats-maintenance-et-logistique",
+      "source": "dreamjob",
+      "contact_email": "recrutement.maroc@yazaki-europe.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-08T00:19:53.300975+00:00",
+      "applied": true,
+      "applied_at": "2026-12-08T00:19:53.300975+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T00:19:53.300975+00:00"
     }
   },
-  "last_updated": "2026-12-07T18:07:23.049474+00:00",
-  "total_applied": 133,
+  "last_updated": "2026-12-08T00:21:03.116606+00:00",
+  "total_applied": 153,
   "total_simulated": 0
 }
