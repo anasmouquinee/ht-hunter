@@ -9463,9 +9463,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-09T12:06:45.751713+00:00"
+    },
+    "4a95b7390c083423": {
+      "title": "Technico-Commercial(e) Industriel(le) – Secteur Automobile",
+      "company": "ENI GROUP",
+      "url": "https://www.rekrute.com/offre-emploi-technico-commerciale-industrielle-secteur-automobile-recrutement-eni-group-tanger-189462.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 83,
+      "matched_skills": [
+        "Génie industriel",
+        "Logistique"
+      ],
+      "first_seen": "2026-12-09T18:07:56.021302+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-09T18:07:56.021302+00:00"
+    },
+    "c0b343338c3e2e8c": {
+      "title": "Consultant Senior Supply Chain & Business Process H/F",
+      "company": "Consort Group",
+      "url": "https://ma.talent.com/view?id=649752113178941115",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-12-09T18:07:58.577328+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-09T18:07:58.577328+00:00"
     }
   },
-  "last_updated": "2026-12-09T12:06:45.751713+00:00",
+  "last_updated": "2026-12-09T18:07:58.577328+00:00",
   "total_applied": 158,
   "total_simulated": 0
 }
