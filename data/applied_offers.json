@@ -9605,9 +9605,57 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-10T06:07:43.770758+00:00"
+    },
+    "301dd87a6f1e5328": {
+      "title": "Acheteur Industriel- Ain sebaa",
+      "company": "AVANTA MAROC",
+      "url": "https://ma.linkedin.com/jobs/view/acheteur-industriel-ain-sebaa-at-avanta-maroc-4497975741",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/acheteur-industriel-ain-sebaa-at-avanta-maroc-4497975741",
+      "hr_name": "Hajar Bizem",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/hajar-bizem-322552135",
+      "is_remunerated": null,
+      "score": 90,
+      "matched_skills": [
+        "Supply chain",
+        "Logistique",
+        "Approvisionnement",
+        "Erp",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-10T12:07:57.950225+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T12:07:57.950225+00:00"
+    },
+    "f7c39b3b92c779f1": {
+      "title": "Responsable Approvisionnement (H/F) à El Bernoussi",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10506264/Responsable-Approvisionnement-(HF)-à-El-Bernoussi.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-10T12:08:01.885140+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T12:08:01.885140+00:00"
     }
   },
-  "last_updated": "2026-12-10T06:07:43.770758+00:00",
+  "last_updated": "2026-12-10T12:08:01.885140+00:00",
   "total_applied": 158,
   "total_simulated": 0
 }
