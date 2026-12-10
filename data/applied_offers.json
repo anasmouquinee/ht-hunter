@@ -9508,9 +9508,83 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-09T18:07:58.577328+00:00"
+    },
+    "9cafa8dac5e1c7db": {
+      "title": "Ingénieur d’Etude en Process (M/F)",
+      "company": "SUEZ",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-d%E2%80%99etude-en-process-m-f-at-suez-4403971825",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-d%E2%80%99etude-en-process-m-f-at-suez-4403971825",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Planification",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-10T00:12:06.185528+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T00:12:06.185528+00:00"
+    },
+    "16a0567391604889": {
+      "title": "Ingénieur Industrialisation Injection Plastique & Assemblage",
+      "company": "ARaymond",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-industrialisation-injection-plastique-assemblage-at-araymond-4500430385",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-industrialisation-injection-plastique-assemblage-at-araymond-4500430385",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Industrialisation"
+      ],
+      "first_seen": "2026-12-10T00:12:06.194187+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T00:12:06.194187+00:00"
+    },
+    "2e39c15c3568a304": {
+      "title": "Hutchinson recrute des ingénieurs, techniciens et gestionnaires à Tanger et Bouskoura",
+      "company": "Hutchinson",
+      "url": "https://joblia.ma/offres-emploi/hutchinson-recrute-des-ingenieurs-techniciens-et-gestionnaires-a-tanger-et-bouskoura",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 100,
+      "matched_skills": [
+        "Génie industriel",
+        "Ingénieur méthodes",
+        "Industrialisation",
+        "Supply chain",
+        "Logistique",
+        "Planification",
+        "Plan industriel et commercial",
+        "Erp"
+      ],
+      "first_seen": "2026-12-10T00:12:11.349419+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T00:12:11.349419+00:00"
     }
   },
-  "last_updated": "2026-12-09T18:07:58.577328+00:00",
+  "last_updated": "2026-12-10T00:12:11.349419+00:00",
   "total_applied": 158,
   "total_simulated": 0
 }
