@@ -9653,9 +9653,105 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-10T12:08:01.885140+00:00"
+    },
+    "f58b196d7b7a925c": {
+      "title": "INGENIEUR CHIFFRAGE ELECTRICITE CFA",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10506651/INGENIEUR-CHIFFRAGE-ELECTRICITE-CFA.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 83,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-10T18:07:33.039773+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T18:07:33.039773+00:00"
+    },
+    "c6592e10b557c56c": {
+      "title": "Offres de stage / postes à temps plein",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10506654/Offres-de-stage-postes-à-temps-plein.html",
+      "source": "marocannonces",
+      "contact_email": "career.klusbedrijf.hr@eduadminhr.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 68,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-10T18:07:36.520491+00:00",
+      "applied": true,
+      "applied_at": "2026-12-10T18:07:36.520491+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T18:07:36.520491+00:00"
+    },
+    "f6066a9c09b4b260": {
+      "title": "Ingénieur Méthodes ( F/H )",
+      "company": "CGI",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-f-h-at-cgi-4500844746",
+      "source": "linkedin_guest",
+      "contact_email": "carrieres.maroc@cgi.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-f-h-at-cgi-4500844746",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 100,
+      "matched_skills": [
+        "Génie industriel",
+        "Ingénieur méthodes",
+        "Industrialisation",
+        "Lean manufacturing",
+        "Kaizen",
+        "5s",
+        "Vsm",
+        "Value stream mapping"
+      ],
+      "first_seen": "2026-12-10T18:07:41.295410+00:00",
+      "applied": true,
+      "applied_at": "2026-12-10T18:07:41.295410+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T18:07:41.295410+00:00"
+    },
+    "f9392099b05d6556": {
+      "title": "Contrôleur de gestion industriel (H/F)",
+      "company": "Entreprise Partenaire (ReKrute)",
+      "url": "https://www.rekrute.com/offre-emploi-controleur-de-gestion-industriel-hf-recrutement-confidentiel-meknes-189486.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Ingénierie industrielle",
+        "Erp"
+      ],
+      "first_seen": "2026-12-10T18:08:15.473031+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T18:08:15.473031+00:00"
     }
   },
-  "last_updated": "2026-12-10T12:08:01.885140+00:00",
-  "total_applied": 158,
+  "last_updated": "2026-12-10T18:08:15.473031+00:00",
+  "total_applied": 160,
   "total_simulated": 0
 }
