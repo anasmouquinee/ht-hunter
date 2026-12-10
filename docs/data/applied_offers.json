@@ -9582,9 +9582,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-10T00:12:11.349419+00:00"
+    },
+    "8badb927ddffb3a6": {
+      "title": "Ingénieur de PRODUCTION",
+      "company": "STMicroelectronics",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-de-production-at-stmicroelectronics-4492992301",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-de-production-at-stmicroelectronics-4492992301",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Continuous improvement",
+        "Lean manufacturing"
+      ],
+      "first_seen": "2026-12-10T06:07:43.770758+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T06:07:43.770758+00:00"
     }
   },
-  "last_updated": "2026-12-10T00:12:11.349419+00:00",
+  "last_updated": "2026-12-10T06:07:43.770758+00:00",
   "total_applied": 158,
   "total_simulated": 0
 }
