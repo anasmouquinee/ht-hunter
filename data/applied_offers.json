@@ -9749,9 +9749,33 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-10T18:08:15.473031+00:00"
+    },
+    "381e62889f3ec64a": {
+      "title": "Ingénieur Conception Faisceaux de Câblages – Casablanca",
+      "company": "Maroc Emploi",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-conception-faisceaux-de-c%C3%A2blages-%E2%80%93-casablanca-at-maroc-emploi-4499625525",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-conception-faisceaux-de-c%C3%A2blages-%E2%80%93-casablanca-at-maroc-emploi-4499625525",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 88,
+      "matched_skills": [
+        "Qualité",
+        "Résolution de problèmes",
+        "Catia"
+      ],
+      "first_seen": "2026-12-11T00:09:42.734770+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T00:09:42.734770+00:00"
     }
   },
-  "last_updated": "2026-12-10T18:08:15.473031+00:00",
+  "last_updated": "2026-12-11T00:09:42.734770+00:00",
   "total_applied": 160,
   "total_simulated": 0
 }
