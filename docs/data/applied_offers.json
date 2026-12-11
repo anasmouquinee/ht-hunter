@@ -9840,9 +9840,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-11T12:07:28.516338+00:00"
+    },
+    "1f88c3bcac981f51": {
+      "title": "Chef d'équipe logistique - Mohammadia - CDI",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10507116/Chef-déquipe-logistique-Mohammadia-CDI.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-11T18:06:51.677057+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T18:06:51.677057+00:00"
     }
   },
-  "last_updated": "2026-12-11T12:07:28.516338+00:00",
+  "last_updated": "2026-12-11T18:06:51.677057+00:00",
   "total_applied": 161,
   "total_simulated": 0
 }
