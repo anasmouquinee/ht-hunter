@@ -9862,9 +9862,122 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-11T18:06:51.677057+00:00"
+    },
+    "06d1516af3609841": {
+      "title": "Responsable de Gestion des Stocks – Imprimerie",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10507188/Responsable-de-Gestion-des-Stocks-–-Imprimerie.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Gestion des stocks"
+      ],
+      "first_seen": "2026-12-12T00:11:10.089362+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T00:11:10.089362+00:00"
+    },
+    "fd7a4f1f074cc780": {
+      "title": "Design Release Engineer (DRE) – Attelage / Trailer Hitch (H/F)",
+      "company": "SEGULA Technologies",
+      "url": "https://ma.linkedin.com/jobs/view/design-release-engineer-dre-%E2%80%93-attelage-trailer-hitch-h-f-at-segula-technologies-4500424263",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/design-release-engineer-dre-%E2%80%93-attelage-trailer-hitch-h-f-at-segula-technologies-4500424263",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 73,
+      "matched_skills": [
+        "Industrialisation",
+        "Qualité",
+        "Résolution de problèmes"
+      ],
+      "first_seen": "2026-12-12T00:11:10.096840+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T00:11:10.096840+00:00"
+    },
+    "e036e8c80b0cb3d8": {
+      "title": "QA Engineer",
+      "company": "IDEMIA Public Security",
+      "url": "https://ma.linkedin.com/jobs/view/qa-engineer-at-idemia-public-security-4498152218",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/qa-engineer-at-idemia-public-security-4498152218",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Continuous improvement"
+      ],
+      "first_seen": "2026-12-12T00:11:10.104075+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T00:11:10.104075+00:00"
+    },
+    "c3b03201305e0fb7": {
+      "title": "Chargé(e) de Suivi du Pilotage Commercial H/F",
+      "company": "RMA - Royale Marocaine d'Assurance",
+      "url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-de-suivi-du-pilotage-commercial-h-f-at-rma-royale-marocaine-d-assurance-4495465845",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-de-suivi-du-pilotage-commercial-h-f-at-rma-royale-marocaine-d-assurance-4495465845",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Amélioration continue",
+        "Vba"
+      ],
+      "first_seen": "2026-12-12T00:11:10.111264+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T00:11:10.111264+00:00"
+    },
+    "bd1e4f6f5674e9f6": {
+      "title": "Lesieur Cristal recrute à Casablanca en laboratoire, maintenance et gestion de stock national",
+      "company": "Lesieur Cristal",
+      "url": "https://joblia.ma/offres-emploi/lesieur-cristal-recrute-a-casablanca-en-laboratoire-maintenance-et-gestion-de-stock-national",
+      "source": "joblia",
+      "contact_email": "recrutement@lesieur-cristal.co.ma",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Gestion de stock"
+      ],
+      "first_seen": "2026-12-12T00:11:13.426398+00:00",
+      "applied": true,
+      "applied_at": "2026-12-12T00:11:13.426398+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T00:11:13.426398+00:00"
     }
   },
-  "last_updated": "2026-12-11T18:06:51.677057+00:00",
-  "total_applied": 161,
+  "last_updated": "2026-12-12T00:11:13.426398+00:00",
+  "total_applied": 162,
   "total_simulated": 0
 }
