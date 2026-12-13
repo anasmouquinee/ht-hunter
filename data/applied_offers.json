@@ -10093,9 +10093,55 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-13T06:10:16.764624+00:00"
+    },
+    "42449464d67a4c6a": {
+      "title": "Quality Engineer",
+      "company": "Hexcel Corporation",
+      "url": "https://ma.linkedin.com/jobs/view/quality-engineer-at-hexcel-corporation-4491841235",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/quality-engineer-at-hexcel-corporation-4491841235",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Continuous improvement",
+        "Six sigma",
+        "5s"
+      ],
+      "first_seen": "2026-12-13T12:08:33.756721+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-13T12:08:33.756721+00:00"
+    },
+    "a39a647a85219199": {
+      "title": "TE Connectivity recrute à Tanger en ingénierie, production, qualité, achats et digital",
+      "company": "TE Connectivity",
+      "url": "https://joblia.ma/offres-emploi/te-connectivity-recrute-a-tanger-en-ingenierie-production-qualite-achats-et-digital",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-13T12:08:38.595138+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-13T12:08:38.595138+00:00"
     }
   },
-  "last_updated": "2026-12-13T06:10:16.764624+00:00",
+  "last_updated": "2026-12-13T12:08:38.595138+00:00",
   "total_applied": 164,
   "total_simulated": 0
 }
