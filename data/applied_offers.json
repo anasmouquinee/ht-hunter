@@ -10236,9 +10236,59 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-14T00:10:07.788082+00:00"
+    },
+    "f6529ae778f1a007": {
+      "title": "Auditeur qualité/Auditrice qualité (profil technique)",
+      "company": "Safran",
+      "url": "https://ma.linkedin.com/jobs/view/auditeur-qualit%C3%A9-auditrice-qualit%C3%A9-profil-technique-at-safran-4495259984",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement.maroc@safrangroup.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/auditeur-qualit%C3%A9-auditrice-qualit%C3%A9-profil-technique-at-safran-4495259984",
+      "hr_name": "Salma Taoufiq",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/salma-taoufiq-",
+      "is_remunerated": null,
+      "score": 100,
+      "matched_skills": [
+        "Génie industriel",
+        "Amélioration continue",
+        "Qualité",
+        "Résolution de problèmes",
+        "8d",
+        "Qrqc",
+        "Amdec"
+      ],
+      "first_seen": "2026-12-14T12:07:48.666873+00:00",
+      "applied": true,
+      "applied_at": "2026-12-14T12:07:48.666873+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T12:07:48.666873+00:00"
+    },
+    "f80566e571a385e4": {
+      "title": "AD Validation Test Engineer H/F",
+      "company": "Stellantis",
+      "url": "https://ma.linkedin.com/jobs/view/ad-validation-test-engineer-h-f-at-stellantis-4328821069",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement.kenitra@stellantis.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ad-validation-test-engineer-h-f-at-stellantis-4328821069",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 63,
+      "matched_skills": [
+        "Simulink"
+      ],
+      "first_seen": "2026-12-14T12:07:53.099108+00:00",
+      "applied": true,
+      "applied_at": "2026-12-14T12:07:53.099108+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T12:07:53.099108+00:00"
     }
   },
-  "last_updated": "2026-12-14T00:10:07.788082+00:00",
-  "total_applied": 165,
+  "last_updated": "2026-12-14T12:07:53.099108+00:00",
+  "total_applied": 167,
   "total_simulated": 0
 }
