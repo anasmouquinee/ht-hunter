@@ -10286,9 +10286,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-14T12:07:53.099108+00:00"
+    },
+    "e2b43ab7981fbf81": {
+      "title": "Ingénieur Support Fonctionnel WPC / Manufacturing CBOM",
+      "company": "ALTEN Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-support-fonctionnel-wpc-manufacturing-cbom-recrutement-alten-maroc-fes-189630.html",
+      "source": "rekrute",
+      "contact_email": "recrutement.maroc@alten.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 68,
+      "matched_skills": [
+        "Génie industriel"
+      ],
+      "first_seen": "2026-12-14T18:15:41.225852+00:00",
+      "applied": true,
+      "applied_at": "2026-12-14T18:15:41.225852+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T18:15:41.225852+00:00"
     }
   },
-  "last_updated": "2026-12-14T12:07:53.099108+00:00",
-  "total_applied": 167,
+  "last_updated": "2026-12-14T18:15:41.225852+00:00",
+  "total_applied": 168,
   "total_simulated": 0
 }
