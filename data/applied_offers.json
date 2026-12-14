@@ -10139,9 +10139,106 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-13T12:08:38.595138+00:00"
+    },
+    "db65ddd25794ff6f": {
+      "title": "ARRA Engineering ouvre les candidatures spontanées et recrute en automobile, IT et supply chain",
+      "company": "ARRA Engineering",
+      "url": "https://joblia.ma/offres-emploi/arra-engineering-ouvre-les-candidatures-spontanees-et-recrute-en-automobile-it-et-supply-chain",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 100,
+      "matched_skills": [
+        "Génie industriel",
+        "Supply chain",
+        "Logistique",
+        "Approvisionnement",
+        "Approvisionnements",
+        "Catia",
+        "Simulink"
+      ],
+      "first_seen": "2026-12-14T00:09:56.249610+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T00:09:56.249610+00:00"
+    },
+    "aa030fc924d3da2f": {
+      "title": "Harmattan AI recrute à Rabat des ingénieurs drones, logiciel embarqué et des profils opérations",
+      "company": "Harmattan AI",
+      "url": "https://joblia.ma/offres-emploi/harmattan-ai-recrute-a-rabat-des-ingenieurs-drones-logiciel-embarque-et-des-profils-operations",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 83,
+      "matched_skills": [
+        "Supply chain",
+        "Qualité",
+        "Iso 9001"
+      ],
+      "first_seen": "2026-12-14T00:10:00.605409+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T00:10:00.605409+00:00"
+    },
+    "fe311bcf6fe39043": {
+      "title": "Harmattan AI",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/entreprises/harmattan-ai",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Supply chain",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-14T00:10:02.920600+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T00:10:02.920600+00:00"
+    },
+    "4d340e5951acedb2": {
+      "title": "Ingénieur Automatisme Industriel / OT (DCS, SCADA, PLC)",
+      "company": "Capgemini Engineering",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-automatisme-industriel-ot-dcs-scada-plc-at-capgemini-engineering-4497977370",
+      "source": "linkedin_guest",
+      "contact_email": "recrutementmaroc.ceg@capgemini.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-automatisme-industriel-ot-dcs-scada-plc-at-capgemini-engineering-4497977370",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Automatisme"
+      ],
+      "first_seen": "2026-12-14T00:10:07.788082+00:00",
+      "applied": true,
+      "applied_at": "2026-12-14T00:10:07.788082+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T00:10:07.788082+00:00"
     }
   },
-  "last_updated": "2026-12-13T12:08:38.595138+00:00",
-  "total_applied": 164,
+  "last_updated": "2026-12-14T00:10:07.788082+00:00",
+  "total_applied": 165,
   "total_simulated": 0
 }
