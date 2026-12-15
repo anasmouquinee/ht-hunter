@@ -10442,9 +10442,97 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-15T12:07:49.941410+00:00"
+    },
+    "fe08ed8f84e3e95a": {
+      "title": "Chargé qualité projets - tanger",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10508844/Chargé-qualité-projets-tanger.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-15T18:08:56.189126+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T18:08:56.189126+00:00"
+    },
+    "a27c864ed0fe6f03": {
+      "title": "Responsable qualité - Kenitra",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10508953/Responsable-qualité-Kenitra.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-15T18:08:59.104429+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T18:08:59.104429+00:00"
+    },
+    "6ce9bd15904cfcb9": {
+      "title": "Responsable qualité",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10509242/Responsable-qualité.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-15T18:09:02.312825+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T18:09:02.312825+00:00"
+    },
+    "1d6ac11c42cfbc0a": {
+      "title": "Tesca recrute 8 profils à Tanger en qualité, maintenance, achats, contrôle de gestion et HSE",
+      "company": "Tesca",
+      "url": "https://joblia.ma/offres-emploi/tesca-recrute-8-profils-a-tanger-en-qualite-maintenance-achats-controle-de-gestion-et-hse",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-15T18:09:09.433140+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T18:09:09.433140+00:00"
     }
   },
-  "last_updated": "2026-12-15T12:07:49.941410+00:00",
+  "last_updated": "2026-12-15T18:09:09.433140+00:00",
   "total_applied": 168,
   "total_simulated": 0
 }
