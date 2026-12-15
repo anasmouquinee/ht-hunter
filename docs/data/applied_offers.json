@@ -10374,9 +10374,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-15T00:13:42.533436+00:00"
+    },
+    "d6b35884b75e9ac3": {
+      "title": "Ingénieur de production",
+      "company": "Beelix Maroc",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-de-production-at-beelix-maroc-4500306460",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-de-production-at-beelix-maroc-4500306460",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 83,
+      "matched_skills": [
+        "Ordonnancement"
+      ],
+      "first_seen": "2026-12-15T06:07:27.122435+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T06:07:27.122435+00:00"
     }
   },
-  "last_updated": "2026-12-15T00:13:42.533436+00:00",
+  "last_updated": "2026-12-15T06:07:27.122435+00:00",
   "total_applied": 168,
   "total_simulated": 0
 }
