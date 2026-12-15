@@ -10396,9 +10396,55 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-15T06:07:27.122435+00:00"
+    },
+    "67079c168a9949e3": {
+      "title": "Chargé expérience client et qualité",
+      "company": "Entreprise Partenaire (ReKrute)",
+      "url": "https://www.rekrute.com/offre-emploi-charge-experience-client-et-qualite-recrutement-confidentiel-rabat-189653.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Amélioration continue",
+        "Qualité",
+        "Résolution de problèmes"
+      ],
+      "first_seen": "2026-12-15T12:07:49.934243+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T12:07:49.934243+00:00"
+    },
+    "d338aa1ffedf391d": {
+      "title": "Installation Engineer - Marrakech/Casablanca/Rabat",
+      "company": "KONE",
+      "url": "https://ma.linkedin.com/jobs/view/installation-engineer-marrakech-casablanca-rabat-at-kone-4498712440",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/installation-engineer-marrakech-casablanca-rabat-at-kone-4498712440",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Continuous improvement"
+      ],
+      "first_seen": "2026-12-15T12:07:49.941410+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T12:07:49.941410+00:00"
     }
   },
-  "last_updated": "2026-12-15T06:07:27.122435+00:00",
+  "last_updated": "2026-12-15T12:07:49.941410+00:00",
   "total_applied": 168,
   "total_simulated": 0
 }
