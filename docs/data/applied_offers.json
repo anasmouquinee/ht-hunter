@@ -10308,9 +10308,75 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-14T18:15:41.225852+00:00"
+    },
+    "4edb73b08dcc7e52": {
+      "title": "Agent Logistique – Poste basé à Berrechid",
+      "company": "MA LOGISTICS",
+      "url": "https://ma.linkedin.com/jobs/view/agent-logistique-%E2%80%93-poste-bas%C3%A9-%C3%A0-berrechid-at-ma-logistics-4502226959",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/agent-logistique-%E2%80%93-poste-bas%C3%A9-%C3%A0-berrechid-at-ma-logistics-4502226959",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 83,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-15T00:13:36.751058+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T00:13:36.751058+00:00"
+    },
+    "f29bc647cc0b4b34": {
+      "title": "INGÉNIEUR QUALITÉ DÉBUTANT",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10508481/INGÉNIEUR-QUALITÉ-DÉBUTANT.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-15T00:13:39.702851+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T00:13:39.702851+00:00"
+    },
+    "18833f56d5619db2": {
+      "title": "COORDINATEUR(TRICE) LOGISTIQUE - RABAT / SALÉ",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10508544/COORDINATEUR(TRICE)-LOGISTIQUE-RABAT-SALÉ.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-15T00:13:42.533436+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T00:13:42.533436+00:00"
     }
   },
-  "last_updated": "2026-12-14T18:15:41.225852+00:00",
+  "last_updated": "2026-12-15T00:13:42.533436+00:00",
   "total_applied": 168,
   "total_simulated": 0
 }
