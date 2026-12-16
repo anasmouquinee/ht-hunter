@@ -10530,9 +10530,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-15T18:09:09.433140+00:00"
+    },
+    "1c96d7c6210ac43f": {
+      "title": "Chargé(e) de planification inspection",
+      "company": "SGS",
+      "url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-de-planification-inspection-at-sgs-4494204389",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-de-planification-inspection-at-sgs-4494204389",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Planification"
+      ],
+      "first_seen": "2026-12-16T00:14:48.799845+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-16T00:14:48.799845+00:00"
     }
   },
-  "last_updated": "2026-12-15T18:09:09.433140+00:00",
+  "last_updated": "2026-12-16T00:14:48.799845+00:00",
   "total_applied": 168,
   "total_simulated": 0
 }
