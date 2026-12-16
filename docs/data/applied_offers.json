@@ -10552,9 +10552,75 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-16T00:14:48.799845+00:00"
+    },
+    "b9ad48071e138420": {
+      "title": "Ingénieur Planification (H/F)",
+      "company": "Sothema",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planification-hf-recrutement-sothema-bouskoura-189681.html",
+      "source": "rekrute",
+      "contact_email": "recrutement@sothema.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 73,
+      "matched_skills": [
+        "Planification"
+      ],
+      "first_seen": "2026-12-16T12:06:22.608565+00:00",
+      "applied": true,
+      "applied_at": "2026-12-16T12:06:22.608565+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-16T12:06:22.608565+00:00"
+    },
+    "7222c4934d3eaf22": {
+      "title": "Coordinateur Logistique / Responsable Plateforme Logistique (H/F)",
+      "company": "Confidential",
+      "url": "https://ma.linkedin.com/jobs/view/coordinateur-logistique-responsable-plateforme-logistique-h-f-at-confidential-4501154206",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/coordinateur-logistique-responsable-plateforme-logistique-h-f-at-confidential-4501154206",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-16T12:06:22.615463+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-16T12:06:22.615463+00:00"
+    },
+    "6201d7bddeca1843": {
+      "title": "IT Manager Senior",
+      "company": "ALTEN Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-it-manager-senior-recrutement-alten-maroc-fes-189251.html",
+      "source": "rekrute",
+      "contact_email": "recrutement.maroc@alten.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-16T12:06:26.449043+00:00",
+      "applied": true,
+      "applied_at": "2026-12-16T12:06:26.449043+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-16T12:06:26.449043+00:00"
     }
   },
-  "last_updated": "2026-12-16T00:14:48.799845+00:00",
-  "total_applied": 168,
+  "last_updated": "2026-12-16T12:06:26.449043+00:00",
+  "total_applied": 170,
   "total_simulated": 0
 }
