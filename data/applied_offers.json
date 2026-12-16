@@ -10618,9 +10618,77 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-16T12:06:26.449043+00:00"
+    },
+    "16d8ffcbb5b9dcd1": {
+      "title": "Ingénieur logistique",
+      "company": "Somagec",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-logistique-recrutement-somagec-casablanca-189707.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Génie industriel",
+        "Supply chain",
+        "Logistique"
+      ],
+      "first_seen": "2026-12-16T18:15:33.446223+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-16T18:15:33.446223+00:00"
+    },
+    "994c006ba3451322": {
+      "title": "Ingénieur Production",
+      "company": "Talents Partners",
+      "url": "https://ma.talent.com/view?id=650359093257309417",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Ingénieur production"
+      ],
+      "first_seen": "2026-12-16T18:15:36.458382+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-16T18:15:36.458382+00:00"
+    },
+    "8738e376bcddd308": {
+      "title": "Chef De Service Methodes Et Ordonnancement",
+      "company": "MaroCadres",
+      "url": "https://ma.talent.com/view?id=650738438816797713",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Ordonnancement"
+      ],
+      "first_seen": "2026-12-16T18:15:38.713366+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-16T18:15:38.713366+00:00"
     }
   },
-  "last_updated": "2026-12-16T12:06:26.449043+00:00",
+  "last_updated": "2026-12-16T18:15:38.713366+00:00",
   "total_applied": 170,
   "total_simulated": 0
 }
