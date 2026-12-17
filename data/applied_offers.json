@@ -10961,9 +10961,99 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-17T12:14:42.406587+00:00"
+    },
+    "4ba407666901d658": {
+      "title": "Ingénieur Excellence Opérationnelle (H/F)",
+      "company": "Richbond",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-excellence-operationnelle-hf-recrutement-richbond-casablanca-189740.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 63,
+      "matched_skills": [
+        "Génie industriel"
+      ],
+      "first_seen": "2026-12-17T18:09:12.497144+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T18:09:12.497144+00:00"
+    },
+    "632e39529a8bfcc5": {
+      "title": "Assiastance De Direction  — Coordinatrice Achats  & Dépôts (H/F)",
+      "company": "DIORH HOLDING",
+      "url": "https://ma.linkedin.com/jobs/view/assiastance-de-direction-%E2%80%94-coordinatrice-achats-d%C3%A9p%C3%B4ts-h-f-at-diorh-4501680108",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/assiastance-de-direction-%E2%80%94-coordinatrice-achats-d%C3%A9p%C3%B4ts-h-f-at-diorh-4501680108",
+      "hr_name": "Aya Amal",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/aya-amal-b0979a295",
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Logistique",
+        "Erp"
+      ],
+      "first_seen": "2026-12-17T18:09:12.507263+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T18:09:12.507263+00:00"
+    },
+    "5df4b9482d9c8ae2": {
+      "title": "Colorado recrute 9 profils à Dar Bouazza, Aïn Sebaâ et Rabat, de la qualité à la vente",
+      "company": "Colorado",
+      "url": "https://joblia.ma/offres-emploi/colorado-recrute-9-profils-a-dar-bouazza-ain-sebaa-et-rabat-de-la-qualite-a-la-vente",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-17T18:09:17.513611+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T18:09:17.513611+00:00"
+    },
+    "eb22e5e5c4d6c20c": {
+      "title": "Ingénieur Méthodes & Industrialisation H/F",
+      "company": "Hutchinson",
+      "url": "https://ma.talent.com/view?id=620537352067425231",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Ingénieur méthodes",
+        "Industrialisation"
+      ],
+      "first_seen": "2026-12-17T18:09:20.040172+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T18:09:20.040172+00:00"
     }
   },
-  "last_updated": "2026-12-17T12:14:42.406587+00:00",
+  "last_updated": "2026-12-17T18:09:20.040172+00:00",
   "total_applied": 173,
   "total_simulated": 0
 }
