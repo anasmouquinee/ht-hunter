@@ -10686,9 +10686,101 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-16T18:15:38.713366+00:00"
+    },
+    "6387c1f47da09bc6": {
+      "title": "Industrialisation Engineer",
+      "company": "Harmattan AI",
+      "url": "https://ma.linkedin.com/jobs/view/industrialisation-engineer-at-harmattan-ai-4503225284",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/industrialisation-engineer-at-harmattan-ai-4503225284",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 83,
+      "matched_skills": [
+        "Industrialisation",
+        "Continuous improvement",
+        "Lean manufacturing",
+        "Odoo",
+        "Erp"
+      ],
+      "first_seen": "2026-12-17T00:08:53.658273+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T00:08:53.658273+00:00"
+    },
+    "7597deed647cb456": {
+      "title": "Responsable Qualité – Secteur BTP (H/F) | Aïn Atiq",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10509521/Responsable-Qualité-–-Secteur-BTP-(HF)-|-Aïn-Atiq.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-17T00:08:56.449171+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T00:08:56.449171+00:00"
+    },
+    "0b1d477fe979ccd1": {
+      "title": "Responsable Approvisionnement & Importation",
+      "company": "Y STRATEGIE",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-approvisionnement-importation-at-y-strategie-4501846222",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-approvisionnement-importation-at-y-strategie-4501846222",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-17T00:08:56.458992+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T00:08:56.458992+00:00"
+    },
+    "5f9ad379a4823390": {
+      "title": "Motherson recrute des agents logistiques expérimentés pour son site de production à Kénitra",
+      "company": "Motherson",
+      "url": "https://joblia.ma/offres-emploi/motherson-recrute-des-agents-logistiques-experimentes-pour-son-site-de-production-a-kenitra",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-17T00:09:02.243317+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T00:09:02.243317+00:00"
     }
   },
-  "last_updated": "2026-12-16T18:15:38.713366+00:00",
+  "last_updated": "2026-12-17T00:09:02.243317+00:00",
   "total_applied": 170,
   "total_simulated": 0
 }
