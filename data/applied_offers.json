@@ -11051,9 +11051,80 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-17T18:09:20.040172+00:00"
+    },
+    "ae841528796d9055": {
+      "title": "OPmobility recrute 9 ingénieurs et profils finance à Tanger en qualité, maintenance, assemblage et études",
+      "company": "OPmobility",
+      "url": "https://joblia.ma/offres-emploi/opmobility-recrute-9-ingenieurs-et-profils-finance-a-tanger-en-qualite-maintenance-assemblage-et-etudes",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 100,
+      "matched_skills": [
+        "Industrialisation",
+        "Tpm",
+        "Qualité",
+        "Iso 14001",
+        "Amdec"
+      ],
+      "first_seen": "2026-12-18T00:09:51.164334+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T00:09:51.164334+00:00"
+    },
+    "167f3c86a88c8769": {
+      "title": "Responsable contrôle qualité produit fini",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10510743/Responsable-contrôle-qualité-produit-fini.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité",
+        "Contrôle qualité"
+      ],
+      "first_seen": "2026-12-18T00:09:53.807736+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T00:09:53.807736+00:00"
+    },
+    "8b152df14effcf0a": {
+      "title": "Commercial Transformation Project Manager - Africa",
+      "company": "BIC",
+      "url": "https://ma.linkedin.com/jobs/view/commercial-transformation-project-manager-africa-at-bic-4495944168",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/commercial-transformation-project-manager-africa-at-bic-4495944168",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-12-18T00:09:53.817993+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T00:09:53.817993+00:00"
     }
   },
-  "last_updated": "2026-12-17T18:09:20.040172+00:00",
+  "last_updated": "2026-12-18T00:09:53.817993+00:00",
   "total_applied": 173,
   "total_simulated": 0
 }
