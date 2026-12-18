@@ -11144,9 +11144,81 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-18T06:06:28.913586+00:00"
+    },
+    "9cbbcdd45c3bdfb1": {
+      "title": "RESPONSABLE INFORMATIQUE (IT)",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10510304/RESPONSABLE-INFORMATIQUE-(IT).html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 80,
+      "matched_skills": [
+        "Amélioration continue",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-18T12:06:52.978745+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T12:06:52.978745+00:00"
+    },
+    "af93f41e81b282ab": {
+      "title": "Ingénieur SSTL – BIW",
+      "company": "SEGULA Technologies",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-sstl-%E2%80%93-biw-at-segula-technologies-4495833531",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement.kenitra@stellantis.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-sstl-%E2%80%93-biw-at-segula-technologies-4495833531",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Génie industriel",
+        "Industrialisation",
+        "Qualité",
+        "Catia"
+      ],
+      "first_seen": "2026-12-18T12:06:58.926858+00:00",
+      "applied": true,
+      "applied_at": "2026-12-18T12:06:58.926858+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T12:06:58.926858+00:00"
+    },
+    "2cd445cd3b432689": {
+      "title": "Expert Technique QA Senior / Architecte en Automatisation des Tests",
+      "company": "SQLI",
+      "url": "https://ma.linkedin.com/jobs/view/expert-technique-qa-senior-architecte-en-automatisation-des-tests-at-sqli-4480503002",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement-maroc@sqli.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/expert-technique-qa-senior-architecte-en-automatisation-des-tests-at-sqli-4480503002",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Industrialisation",
+        "Qualité",
+        "Résolution de problèmes"
+      ],
+      "first_seen": "2026-12-18T12:07:04.240500+00:00",
+      "applied": true,
+      "applied_at": "2026-12-18T12:07:04.240500+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T12:07:04.240500+00:00"
     }
   },
-  "last_updated": "2026-12-18T06:06:28.913586+00:00",
-  "total_applied": 173,
+  "last_updated": "2026-12-18T12:07:04.240500+00:00",
+  "total_applied": 175,
   "total_simulated": 0
 }
