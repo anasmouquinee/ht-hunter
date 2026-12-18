@@ -11216,9 +11216,78 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-18T12:07:04.240500+00:00"
+    },
+    "5d298123e89881e7": {
+      "title": "Quality Assurance Engineer",
+      "company": "Forterro",
+      "url": "https://ma.linkedin.com/jobs/view/quality-assurance-engineer-at-forterro-4504109523",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/quality-assurance-engineer-at-forterro-4504109523",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Erp"
+      ],
+      "first_seen": "2026-12-18T18:08:29.063332+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T18:08:29.063332+00:00"
+    },
+    "141224db00e20b7b": {
+      "title": "Ingénieur sécurité (F/H)",
+      "company": "Sofrecom Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-securite-fh-recrutement-sofrecom-maroc-rabat-188202.html",
+      "source": "rekrute",
+      "contact_email": "recrutement.maroc@sofrecom.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Gestion des flux",
+        "Résolution de problèmes"
+      ],
+      "first_seen": "2026-12-18T18:08:32.258706+00:00",
+      "applied": true,
+      "applied_at": "2026-12-18T18:08:32.258706+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T18:08:32.258706+00:00"
+    },
+    "93c512e5da1b5219": {
+      "title": "Observability Engineer",
+      "company": "ChapsVision",
+      "url": "https://ma.linkedin.com/jobs/view/observability-engineer-at-chapsvision-4480255581",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/observability-engineer-at-chapsvision-4480255581",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Industrialisation",
+        "Amélioration continue",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-18T18:08:32.268811+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T18:08:32.268811+00:00"
     }
   },
-  "last_updated": "2026-12-18T12:07:04.240500+00:00",
-  "total_applied": 175,
+  "last_updated": "2026-12-18T18:08:32.268811+00:00",
+  "total_applied": 176,
   "total_simulated": 0
 }
