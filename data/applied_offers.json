@@ -11122,9 +11122,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-18T00:09:53.817993+00:00"
+    },
+    "bd53ae817812f88c": {
+      "title": "Ingénieur Méthodes",
+      "company": "TRIGO",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-at-trigo-4501670534",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thodes-at-trigo-4501670534",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Ingénieur méthodes"
+      ],
+      "first_seen": "2026-12-18T06:06:28.913586+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T06:06:28.913586+00:00"
     }
   },
-  "last_updated": "2026-12-18T00:09:53.817993+00:00",
+  "last_updated": "2026-12-18T06:06:28.913586+00:00",
   "total_applied": 173,
   "total_simulated": 0
 }
