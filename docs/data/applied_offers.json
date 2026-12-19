@@ -11285,9 +11285,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-18T18:08:32.268811+00:00"
+    },
+    "591dcbc2be3eab4d": {
+      "title": "Coordinateur(trice) Technique (H/F)",
+      "company": "Parthenon Holding",
+      "url": "https://ma.linkedin.com/jobs/view/coordinateur-trice-technique-h-f-at-parthenon-holding-4503202331",
+      "source": "linkedin_guest",
+      "contact_email": "coordinateur-technique-audiovisuel@parthenon.odoo.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/coordinateur-trice-technique-h-f-at-parthenon-holding-4503202331",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Odoo"
+      ],
+      "first_seen": "2026-12-19T00:08:47.339832+00:00",
+      "applied": true,
+      "applied_at": "2026-12-19T00:08:47.339832+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-19T00:08:47.339832+00:00"
     }
   },
-  "last_updated": "2026-12-18T18:08:32.268811+00:00",
-  "total_applied": 176,
+  "last_updated": "2026-12-19T00:08:47.339832+00:00",
+  "total_applied": 177,
   "total_simulated": 0
 }
