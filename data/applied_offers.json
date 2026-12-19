@@ -11351,9 +11351,81 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-19T06:06:23.621743+00:00"
+    },
+    "1eb97ca7b3e6cf79": {
+      "title": "SEBN Maroc ouvre les candidatures spontanées à Bouknadel pour techniciens, ingénieurs et profils support",
+      "company": "SEBN Maroc",
+      "url": "https://joblia.ma/offres-emploi/sebn-maroc-ouvre-les-candidatures-spontanees-a-bouknadel-pour-techniciens-ingenieurs-et-profils-support",
+      "source": "joblia",
+      "contact_email": "recrutement.sews@sews-eeb.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 73,
+      "matched_skills": [
+        "Logistique",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-19T12:07:35.809468+00:00",
+      "applied": true,
+      "applied_at": "2026-12-19T12:07:35.809468+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-19T12:07:35.809468+00:00"
+    },
+    "1b73ed1c609b7d1a": {
+      "title": "Project Industrialization Engineer",
+      "company": "Eaton",
+      "url": "https://ma.linkedin.com/jobs/view/project-industrialization-engineer-at-eaton-4502581505",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/project-industrialization-engineer-at-eaton-4502581505",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 85,
+      "matched_skills": [
+        "Continuous improvement",
+        "Lean manufacturing",
+        "Six sigma",
+        "5s",
+        "Supply chain",
+        "Erp"
+      ],
+      "first_seen": "2026-12-19T12:07:35.817453+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-19T12:07:35.817453+00:00"
+    },
+    "c0ab8fe7d8ce87f4": {
+      "title": "Responsable des Méthodes & Industrialisation",
+      "company": "ELECTRO SOUND INDUSTRIES (INES)",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-des-m%C3%A9thodes-industrialisation-at-electro-sound-industries-ines-4504347514",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-des-m%C3%A9thodes-industrialisation-at-electro-sound-industries-ines-4504347514",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Industrialisation"
+      ],
+      "first_seen": "2026-12-19T12:07:35.827746+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-19T12:07:35.827746+00:00"
     }
   },
-  "last_updated": "2026-12-19T06:06:23.621743+00:00",
-  "total_applied": 177,
+  "last_updated": "2026-12-19T12:07:35.827746+00:00",
+  "total_applied": 178,
   "total_simulated": 0
 }
