@@ -11307,9 +11307,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-19T00:08:47.339832+00:00"
+    },
+    "05afaba73f356504": {
+      "title": "RESPONSABLE QUALITE",
+      "company": "Talents Partners",
+      "url": "https://ma.talent.com/view?id=650359096663870697",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Qualite"
+      ],
+      "first_seen": "2026-12-19T06:06:21.401115+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-19T06:06:21.401115+00:00"
+    },
+    "724f3088415e9c2a": {
+      "title": "Responsable planification",
+      "company": "Talents Partners",
+      "url": "https://ma.talent.com/view?id=534436505548228582",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Planification"
+      ],
+      "first_seen": "2026-12-19T06:06:23.621743+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-19T06:06:23.621743+00:00"
     }
   },
-  "last_updated": "2026-12-19T00:08:47.339832+00:00",
+  "last_updated": "2026-12-19T06:06:23.621743+00:00",
   "total_applied": 177,
   "total_simulated": 0
 }
