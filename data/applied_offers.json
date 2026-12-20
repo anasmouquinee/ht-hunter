@@ -11445,9 +11445,106 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-20T00:14:34.575020+00:00"
+    },
+    "dfebe44ea39f514c": {
+      "title": "Responsable Achats Techniques & Développement Fournisseurs",
+      "company": "MMI Weapon Systems",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-achats-techniques-d%C3%A9veloppement-fournisseurs-at-mmi-weapon-systems-4504371989",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-achats-techniques-d%C3%A9veloppement-fournisseurs-at-mmi-weapon-systems-4504371989",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 93,
+      "matched_skills": [
+        "Génie industriel",
+        "Supply chain",
+        "Achats industriels",
+        "Erp",
+        "Qualité",
+        "Contrôle qualité",
+        "Iso 9001"
+      ],
+      "first_seen": "2026-12-20T18:12:27.601567+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-20T18:12:27.601567+00:00"
+    },
+    "4974823d6c5ed2f5": {
+      "title": "Techniciens Opérateurs de Production",
+      "company": "PROMAN Maroc",
+      "url": "https://ma.linkedin.com/jobs/view/techniciens-op%C3%A9rateurs-de-production-at-proman-maroc-4502949541",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/techniciens-op%C3%A9rateurs-de-production-at-proman-maroc-4502949541",
+      "hr_name": "Abdelghafour B.",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/abdelgha4birame",
+      "is_remunerated": null,
+      "score": 88,
+      "matched_skills": [
+        "Approvisionnement",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-20T18:12:27.611067+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-20T18:12:27.611067+00:00"
+    },
+    "e3877b06a4660417": {
+      "title": "SOMAGEC recrute 10 ingénieurs et cadres BTP à Casablanca, Rabat et Tanger en planning, méthodes, qualité et logistique",
+      "company": "SOMAGEC",
+      "url": "https://joblia.ma/offres-emploi/somagec-recrute-10-ingenieurs-et-cadres-btp-a-casablanca-rabat-et-tanger-en-planning-methodes-qualite-et-logistique",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Logistique",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-20T18:12:32.880850+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-20T18:12:32.880850+00:00"
+    },
+    "e6b4576db31c29c6": {
+      "title": "ADKA Auto recrute 17 profils à Tanger en vente, après-vente, logistique, finance, qualité et direction de concession",
+      "company": "ADKA Auto",
+      "url": "https://joblia.ma/offres-emploi/adka-auto-recrute-17-profils-a-tanger-en-vente-apres-vente-logistique-finance-qualite-et-direction-de-concession",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Logistique",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-20T18:12:37.579310+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-20T18:12:37.579310+00:00"
     }
   },
-  "last_updated": "2026-12-20T00:14:34.575020+00:00",
+  "last_updated": "2026-12-20T18:12:37.579310+00:00",
   "total_applied": 178,
   "total_simulated": 0
 }
