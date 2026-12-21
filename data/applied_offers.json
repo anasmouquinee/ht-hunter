@@ -11586,9 +11586,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-21T00:09:51.782431+00:00"
+    },
+    "144108b41c1e6086": {
+      "title": "Senior Expert Moyens de Paiement (MDP)",
+      "company": "Saham Bank (Officiel)",
+      "url": "https://ma.linkedin.com/jobs/view/senior-expert-moyens-de-paiement-mdp-at-saham-bank-officiel-4501689655",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/senior-expert-moyens-de-paiement-mdp-at-saham-bank-officiel-4501689655",
+      "hr_name": "Sanaa SEMOUD",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/sanaa-semoud-bb394185",
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-21T06:08:18.861756+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T06:08:18.861756+00:00"
     }
   },
-  "last_updated": "2026-12-21T00:09:51.782431+00:00",
+  "last_updated": "2026-12-21T06:08:18.861756+00:00",
   "total_applied": 178,
   "total_simulated": 0
 }
