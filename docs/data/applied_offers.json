@@ -11608,9 +11608,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-21T06:08:18.861756+00:00"
+    },
+    "c268ece6265b4975": {
+      "title": "PLANIFICATEUR/ORDONNANCEUR (H/F)",
+      "company": "Talents Partners",
+      "url": "https://ma.talent.com/view?id=650359059658378473",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Planificateur"
+      ],
+      "first_seen": "2026-12-21T12:07:23.720333+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T12:07:23.720333+00:00"
     }
   },
-  "last_updated": "2026-12-21T06:08:18.861756+00:00",
+  "last_updated": "2026-12-21T12:07:23.720333+00:00",
   "total_applied": 178,
   "total_simulated": 0
 }
