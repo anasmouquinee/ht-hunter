@@ -11542,9 +11542,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-20T18:12:37.579310+00:00"
+    },
+    "ba6d4fe8998c2da8": {
+      "title": "Ingénieur Production – Injection Plastique",
+      "company": "Talents Partners",
+      "url": "https://ma.talent.com/view?id=650381553565108738",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Ingénieur production"
+      ],
+      "first_seen": "2026-12-21T00:09:46.332428+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T00:09:46.332428+00:00"
+    },
+    "798e65358bcf573a": {
+      "title": "COMVEX recrute 8 profils à Casablanca en développement Salesforce, ERP F&O, réseaux, fibre FTTH et direction de bureau d’études",
+      "company": "COMVEX",
+      "url": "https://joblia.ma/offres-emploi/comvex-recrute-8-profils-a-casablanca-en-developpement-salesforce-erp-fo-reseaux-fibre-ftth-et-direction-de-bureau-detudes",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Erp"
+      ],
+      "first_seen": "2026-12-21T00:09:51.782431+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T00:09:51.782431+00:00"
     }
   },
-  "last_updated": "2026-12-20T18:12:37.579310+00:00",
+  "last_updated": "2026-12-21T00:09:51.782431+00:00",
   "total_applied": 178,
   "total_simulated": 0
 }
