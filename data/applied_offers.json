@@ -11675,9 +11675,76 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-21T18:18:15.404142+00:00"
+    },
+    "5002e1794314cb76": {
+      "title": "VISEO ouvre les candidatures spontanées pour ses métiers du conseil, du développement et de la data à Casablanca",
+      "company": "VISEO",
+      "url": "https://joblia.ma/offres-emploi/viseo-ouvre-les-candidatures-spontanees-pour-ses-metiers-du-conseil-du-developpement-et-de-la-data-a-casablanca",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 78,
+      "matched_skills": [
+        "Supply chain",
+        "Erp"
+      ],
+      "first_seen": "2026-12-22T00:10:15.067491+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-22T00:10:15.067491+00:00"
+    },
+    "3df1024ee6af5c3e": {
+      "title": "AVL Maroc recrute des ingénieurs en cybersécurité embarquée, C++, batterie, hydrogène, tests HIL et électronique",
+      "company": "AVL Maroc",
+      "url": "https://joblia.ma/offres-emploi/avl-maroc-recrute-des-ingenieurs-en-cybersecurite-embarquee-c-batterie-hydrogene-tests-hil-et-electronique",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 68,
+      "matched_skills": [
+        "Simulink"
+      ],
+      "first_seen": "2026-12-22T00:10:19.914772+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-22T00:10:19.914772+00:00"
+    },
+    "53d68662897221eb": {
+      "title": "Sothema recrute en export, marketing international, supply chain, Sage X3, HSE et médical à Casablanca et Bouskoura",
+      "company": "Sothema",
+      "url": "https://joblia.ma/offres-emploi/sothema-recrute-en-export-marketing-international-supply-chain-sage-x3-hse-et-medical-a-casablanca-et-bouskoura",
+      "source": "joblia",
+      "contact_email": "recrutement@sothema.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-12-22T00:10:23.716767+00:00",
+      "applied": true,
+      "applied_at": "2026-12-22T00:10:23.716767+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-22T00:10:23.716767+00:00"
     }
   },
-  "last_updated": "2026-12-21T18:18:15.404142+00:00",
-  "total_applied": 179,
+  "last_updated": "2026-12-22T00:10:23.716767+00:00",
+  "total_applied": 180,
   "total_simulated": 0
 }
