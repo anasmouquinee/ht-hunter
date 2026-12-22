@@ -11768,9 +11768,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-22T12:07:12.394136+00:00"
+    },
+    "a3e18e87236e5990": {
+      "title": "Ingénieur Planification H/F  BOUSKOURA",
+      "company": "Sothema",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planification-hf-bouskoura-recrutement-sothema-bouskoura-189909.html",
+      "source": "rekrute",
+      "contact_email": "recrutement@sothema.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 73,
+      "matched_skills": [
+        "Planification"
+      ],
+      "first_seen": "2026-12-22T18:14:08.655296+00:00",
+      "applied": true,
+      "applied_at": "2026-12-22T18:14:08.655296+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-22T18:14:08.655296+00:00"
+    },
+    "7cb454500bfa25bc": {
+      "title": "Responsable Approvisionnement – Casablanca",
+      "company": "Maroc Emploi",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-approvisionnement-%E2%80%93-casablanca-at-maroc-emploi-4504435983",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-approvisionnement-%E2%80%93-casablanca-at-maroc-emploi-4504435983",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-22T18:14:08.663192+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-22T18:14:08.663192+00:00"
     }
   },
-  "last_updated": "2026-12-22T12:07:12.394136+00:00",
-  "total_applied": 180,
+  "last_updated": "2026-12-22T18:14:08.663192+00:00",
+  "total_applied": 181,
   "total_simulated": 0
 }
