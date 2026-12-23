@@ -11812,9 +11812,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-22T18:14:08.663192+00:00"
+    },
+    "d90db67d27618a5e": {
+      "title": "Hygiéniste / Chargé(e) de qualité Hôtellerie / Restauration",
+      "company": "EXPERIENCIAH",
+      "url": "https://ma.talent.com/view?id=629358308015217643",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-23T00:08:58.095955+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T00:08:58.095955+00:00"
+    },
+    "486f666945599adb": {
+      "title": "Ingénieur production",
+      "company": "Talents Partners",
+      "url": "https://ma.talent.com/view?id=650359049710144745",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Ingénieur production"
+      ],
+      "first_seen": "2026-12-23T00:09:00.166357+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T00:09:00.166357+00:00"
     }
   },
-  "last_updated": "2026-12-22T18:14:08.663192+00:00",
+  "last_updated": "2026-12-23T00:09:00.166357+00:00",
   "total_applied": 181,
   "total_simulated": 0
 }
