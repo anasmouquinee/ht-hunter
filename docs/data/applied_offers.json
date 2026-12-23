@@ -11906,9 +11906,79 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-23T12:06:45.876664+00:00"
+    },
+    "963736a6762da5b7": {
+      "title": "Chargé(e) des Achats et de la Facturation",
+      "company": "Super Auto Group",
+      "url": "https://www.rekrute.com/offre-emploi-chargee-des-achats-et-de-la-facturation-recrutement-super-auto-group-rabat-189941.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Amélioration continue",
+        "Gestion des achats",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-23T18:17:50.171549+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T18:17:50.171549+00:00"
+    },
+    "2291d9893345db54": {
+      "title": "Magasinier – Menuiserie Bois (H/F)",
+      "company": "Carl Rogers Consulting",
+      "url": "https://www.rekrute.com/offre-emploi-magasinier-menuiserie-bois-hf-recrutement-carl-rogers-consulting-casablanca-189946.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Logistique",
+        "Gestion des stocks",
+        "Gestion de stock"
+      ],
+      "first_seen": "2026-12-23T18:18:23.500017+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T18:18:23.500017+00:00"
+    },
+    "28d5fd392960d801": {
+      "title": "Responsable Approvisionnement Stock (H/F)",
+      "company": "MARJANE GROUP",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-approvisionnement-stock-h-f-at-marjane-group-4504808794",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-approvisionnement-stock-h-f-at-marjane-group-4504808794",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-23T18:18:23.507763+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T18:18:23.507763+00:00"
     }
   },
-  "last_updated": "2026-12-23T12:06:45.876664+00:00",
+  "last_updated": "2026-12-23T18:18:23.507763+00:00",
   "total_applied": 181,
   "total_simulated": 0
 }
