@@ -11856,9 +11856,59 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-23T00:09:00.166357+00:00"
+    },
+    "ed0e8e933e150a0e": {
+      "title": "Senior Quality Engineer",
+      "company": "Eaton",
+      "url": "https://ma.linkedin.com/jobs/view/senior-quality-engineer-at-eaton-4503179522",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/senior-quality-engineer-at-eaton-4503179522",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 88,
+      "matched_skills": [
+        "Continuous improvement",
+        "Lean manufacturing",
+        "Six sigma",
+        "8d",
+        "Ishikawa"
+      ],
+      "first_seen": "2026-12-23T12:06:45.866019+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T12:06:45.866019+00:00"
+    },
+    "205664635f6f2557": {
+      "title": "Supply Chain & Logistics Manager",
+      "company": "Confidential",
+      "url": "https://ma.linkedin.com/jobs/view/supply-chain-logistics-manager-at-confidential-4503653372",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/supply-chain-logistics-manager-at-confidential-4503653372",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 80,
+      "matched_skills": [
+        "Continuous improvement",
+        "Supply chain",
+        "Erp"
+      ],
+      "first_seen": "2026-12-23T12:06:45.876664+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T12:06:45.876664+00:00"
     }
   },
-  "last_updated": "2026-12-23T00:09:00.166357+00:00",
+  "last_updated": "2026-12-23T12:06:45.876664+00:00",
   "total_applied": 181,
   "total_simulated": 0
 }
