@@ -12021,9 +12021,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-24T00:09:34.745574+00:00"
+    },
+    "be43f45831623f1a": {
+      "title": "Alstom recrute à Rabat et Casablanca des ingénieurs signalisation, cybersécurité, essais et un directeur adjoint du projet TGV",
+      "company": "Alstom",
+      "url": "https://joblia.ma/offres-emploi/alstom-recrute-a-rabat-et-casablanca-des-ingenieurs-signalisation-cybersecurite-essais-et-un-directeur-adjoint-du-projet-tgv",
+      "source": "joblia",
+      "contact_email": "recrutement.maroc@alstomgroup.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 88,
+      "matched_skills": [
+        "Amélioration continue",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-24T06:07:36.487037+00:00",
+      "applied": true,
+      "applied_at": "2026-12-24T06:07:36.487037+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T06:07:36.487037+00:00"
     }
   },
-  "last_updated": "2026-12-24T00:09:34.745574+00:00",
-  "total_applied": 182,
+  "last_updated": "2026-12-24T06:07:36.487037+00:00",
+  "total_applied": 183,
   "total_simulated": 0
 }
