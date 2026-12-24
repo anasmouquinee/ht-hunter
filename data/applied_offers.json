@@ -11976,9 +11976,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-23T18:18:23.507763+00:00"
+    },
+    "8d22e31a809f99ce": {
+      "title": "Ingénieur Process Industrialisation F/H",
+      "company": "HOUSE OF ABY",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-process-industrialisation-f-h-at-house-of-aby-4503561668",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-process-industrialisation-f-h-at-house-of-aby-4503561668",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Industrialisation",
+        "Ingénieur process"
+      ],
+      "first_seen": "2026-12-24T00:09:30.660880+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T00:09:30.660880+00:00"
+    },
+    "4bc9a2dc1f4cdc06": {
+      "title": "Stage en Sourcing",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10513680/Stage-en-Sourcing.html",
+      "source": "marocannonces",
+      "contact_email": "recrutement@manpower-maroc.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 65,
+      "matched_skills": [
+        "Planification"
+      ],
+      "first_seen": "2026-12-24T00:09:34.745574+00:00",
+      "applied": true,
+      "applied_at": "2026-12-24T00:09:34.745574+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T00:09:34.745574+00:00"
     }
   },
-  "last_updated": "2026-12-23T18:18:23.507763+00:00",
-  "total_applied": 181,
+  "last_updated": "2026-12-24T00:09:34.745574+00:00",
+  "total_applied": 182,
   "total_simulated": 0
 }
