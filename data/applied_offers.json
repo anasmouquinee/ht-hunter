@@ -12044,9 +12044,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-24T06:07:36.487037+00:00"
+    },
+    "c22caefa5e104789": {
+      "title": "Freight Rate Negotiation  Professional Morocco",
+      "company": "CEVA Logistics",
+      "url": "https://ma.linkedin.com/jobs/view/freight-rate-negotiation-professional-morocco-at-ceva-logistics-4504208208",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/freight-rate-negotiation-professional-morocco-at-ceva-logistics-4504208208",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 60,
+      "matched_skills": [
+        "Supply chain",
+        "Erp"
+      ],
+      "first_seen": "2026-12-24T12:07:21.317324+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T12:07:21.317324+00:00"
+    },
+    "1dd3695ae55339ad": {
+      "title": "Chargé(e) d'approvisionnement",
+      "company": "Tractafric Equipment",
+      "url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-d-approvisionnement-at-tractafric-equipment-4506166010",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/charg%C3%A9-e-d-approvisionnement-at-tractafric-equipment-4506166010",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Approvisionnement"
+      ],
+      "first_seen": "2026-12-24T12:07:21.324973+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T12:07:21.324973+00:00"
     }
   },
-  "last_updated": "2026-12-24T06:07:36.487037+00:00",
+  "last_updated": "2026-12-24T12:07:21.324973+00:00",
   "total_applied": 183,
   "total_simulated": 0
 }
