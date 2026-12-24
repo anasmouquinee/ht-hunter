@@ -12089,9 +12089,56 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-24T12:07:21.324973+00:00"
+    },
+    "ebd11ccdf167f55b": {
+      "title": "Responsable planification & pilotage",
+      "company": "AXA Services Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-responsable-planification-pilotage-recrutement-axa-services-maroc-rabat-189977.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Amélioration continue",
+        "Planification"
+      ],
+      "first_seen": "2026-12-24T18:07:38.248513+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T18:07:38.248513+00:00"
+    },
+    "049922d032243f40": {
+      "title": "Purchasing Engineer",
+      "company": "Hexcel Corporation",
+      "url": "https://ma.linkedin.com/jobs/view/purchasing-engineer-at-hexcel-corporation-4458976690",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/purchasing-engineer-at-hexcel-corporation-4458976690",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 78,
+      "matched_skills": [
+        "Continuous improvement",
+        "Supply chain",
+        "Erp"
+      ],
+      "first_seen": "2026-12-24T18:07:38.257237+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T18:07:38.257237+00:00"
     }
   },
-  "last_updated": "2026-12-24T12:07:21.324973+00:00",
+  "last_updated": "2026-12-24T18:07:38.257237+00:00",
   "total_applied": 183,
   "total_simulated": 0
 }
