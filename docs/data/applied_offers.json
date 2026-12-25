@@ -12136,9 +12136,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-24T18:07:38.257237+00:00"
+    },
+    "2edda99e776d31b0": {
+      "title": "Data Annotator AI Projects Remote VW10017",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10514649/Data-Annotator-AI-Projects-Remote-VW10017.html",
+      "source": "marocannonces",
+      "contact_email": "jobs@vascowork.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 65,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-25T00:08:52.322286+00:00",
+      "applied": true,
+      "applied_at": "2026-12-25T00:08:52.322286+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-25T00:08:52.322286+00:00"
+    },
+    "210903cbd24d23d7": {
+      "title": "Eaton recrute 8 profils en qualité, production, maintenance, support logiciel et vente à Casablanca et Tanger, avec des salaires jusqu’à 20 000 MAD",
+      "company": "Eaton",
+      "url": "https://joblia.ma/offres-emploi/eaton-recrute-8-profils-en-qualite-production-maintenance-support-logiciel-et-vente-a-casablanca-et-tanger-avec-des-salaires-jusqua-20-000-mad",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-25T00:08:57.331911+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-25T00:08:57.331911+00:00"
     }
   },
-  "last_updated": "2026-12-24T18:07:38.257237+00:00",
-  "total_applied": 183,
+  "last_updated": "2026-12-25T00:08:57.331911+00:00",
+  "total_applied": 184,
   "total_simulated": 0
 }
