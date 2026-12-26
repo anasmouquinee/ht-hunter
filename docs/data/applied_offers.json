@@ -12225,9 +12225,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-26T06:06:55.085225+00:00"
+    },
+    "616b185f5b89fec6": {
+      "title": "HCLTech recrute un agent de support informatique L1 germanophone à Rabat avec allemand B2 minimum et 1 à 3 ans d’expérience en service desk",
+      "company": "HCLTech",
+      "url": "https://joblia.ma/offres-emploi/hcltech-recrute-un-agent-de-support-informatique-l1-germanophone-a-rabat-avec-allemand-b2-minimum-et-1-a-3-ans-dexperience-en-service-desk",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": "https://www.linkedin.com/jobs/view/4506392160",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 80,
+      "matched_skills": [
+        "Amélioration continue",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-26T12:09:00.922119+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-26T12:09:00.922119+00:00"
+    },
+    "c5e9ad683291198d": {
+      "title": "Coordinateur logistique-BOUSKOURA",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10515311/Coordinateur-logistique-BOUSKOURA.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Logistique"
+      ],
+      "first_seen": "2026-12-26T12:09:04.032902+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-26T12:09:04.032902+00:00"
     }
   },
-  "last_updated": "2026-12-26T06:06:55.085225+00:00",
+  "last_updated": "2026-12-26T12:09:04.032902+00:00",
   "total_applied": 184,
   "total_simulated": 0
 }
