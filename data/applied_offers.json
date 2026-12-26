@@ -12202,9 +12202,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-25T12:15:31.370609+00:00"
+    },
+    "e0f8652479dd4154": {
+      "title": "Le Groupement Sanitaire Territorial Fès-Meknès ouvre 69 postes sur concours pour médecins, ingénieurs, administrateurs et techniciens",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/offres-emploi/le-groupement-sanitaire-territorial-fes-meknes-ouvre-69-postes-sur-concours-pour-medecins-ingenieurs-administrateurs-et-techniciens",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 73,
+      "matched_skills": [
+        "Approvisionnement",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-26T06:06:55.085225+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-26T06:06:55.085225+00:00"
     }
   },
-  "last_updated": "2026-12-25T12:15:31.370609+00:00",
+  "last_updated": "2026-12-26T06:06:55.085225+00:00",
   "total_applied": 184,
   "total_simulated": 0
 }
