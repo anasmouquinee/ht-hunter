@@ -12270,9 +12270,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-26T12:09:04.032902+00:00"
+    },
+    "cb66324e1386cbdc": {
+      "title": "Directeur Supply Chain Groupe",
+      "company": "DIORH",
+      "url": "https://ma.talent.com/view?id=651759884086355670",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-12-26T18:07:30.256720+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-26T18:07:30.256720+00:00"
     }
   },
-  "last_updated": "2026-12-26T12:09:04.032902+00:00",
+  "last_updated": "2026-12-26T18:07:30.256720+00:00",
   "total_applied": 184,
   "total_simulated": 0
 }
