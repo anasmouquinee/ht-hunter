@@ -12292,9 +12292,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-26T18:07:30.256720+00:00"
+    },
+    "17dacb7e626db2d1": {
+      "title": "Responsable Qualité et Formation Site (H/F)",
+      "company": "INTELCIA",
+      "url": "https://ma.linkedin.com/jobs/view/responsable-qualit%C3%A9-et-formation-site-h-f-at-intelcia-4495316400",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement.it@intelcia.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/responsable-qualit%C3%A9-et-formation-site-h-f-at-intelcia-4495316400",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-27T00:09:45.008421+00:00",
+      "applied": true,
+      "applied_at": "2026-12-27T00:09:45.008421+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-27T00:09:45.008421+00:00"
     }
   },
-  "last_updated": "2026-12-26T18:07:30.256720+00:00",
-  "total_applied": 184,
+  "last_updated": "2026-12-27T00:09:45.008421+00:00",
+  "total_applied": 185,
   "total_simulated": 0
 }
