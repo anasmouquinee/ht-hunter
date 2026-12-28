@@ -12337,9 +12337,79 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-28T00:09:17.091750+00:00"
+    },
+    "5167d172e14c7df3": {
+      "title": "INGENIEUR BTP",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10516399/INGENIEUR-BTP.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 65,
+      "matched_skills": [
+        "Planification",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-28T18:10:38.721833+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-28T18:10:38.721833+00:00"
+    },
+    "6185bf0746acd5ee": {
+      "title": "team leader-Claims ( Shared Services Center)",
+      "company": "Coface",
+      "url": "https://ma.linkedin.com/jobs/view/team-leader-claims-shared-services-center-at-coface-4506684792",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement-maroc@coface.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/team-leader-claims-shared-services-center-at-coface-4506684792",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Amélioration continue",
+        "Planification",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-28T18:10:42.629350+00:00",
+      "applied": true,
+      "applied_at": "2026-12-28T18:10:42.629350+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-28T18:10:42.629350+00:00"
+    },
+    "ddca8f4ae353ab9e": {
+      "title": "Groupe Bel recrute 8 profils au Maroc, directeur d’usine, ingénieur qualité, marketing, supply chain et stages",
+      "company": "Groupe Bel",
+      "url": "https://joblia.ma/offres-emploi/groupe-bel-recrute-8-profils-au-maroc-directeur-dusine-ingenieur-qualite-marketing-supply-chain-et-stages",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 75,
+      "matched_skills": [
+        "Supply chain",
+        "Qualité"
+      ],
+      "first_seen": "2026-12-28T18:10:50.250559+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-28T18:10:50.250559+00:00"
     }
   },
-  "last_updated": "2026-12-28T00:09:17.091750+00:00",
-  "total_applied": 185,
+  "last_updated": "2026-12-28T18:10:50.250559+00:00",
+  "total_applied": 186,
   "total_simulated": 0
 }
