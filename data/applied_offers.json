@@ -12430,9 +12430,78 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-29T12:07:20.167097+00:00"
+    },
+    "ee96cd9f9d86af30": {
+      "title": "Production & Planning Engineer",
+      "company": "Jotun Middle East, India and Africa (MEIA)",
+      "url": "https://ma.linkedin.com/jobs/view/production-planning-engineer-at-jotun-middle-east-india-and-africa-meia-4505872332",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/production-planning-engineer-at-jotun-middle-east-india-and-africa-meia-4505872332",
+      "hr_name": "Oumaïma Amahrit",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/ouma%C3%AFma-amahrit-9972a87a",
+      "is_remunerated": null,
+      "score": 98,
+      "matched_skills": [
+        "Continuous improvement",
+        "5s",
+        "Supply chain",
+        "Erp"
+      ],
+      "first_seen": "2026-12-29T18:06:25.791639+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T18:06:25.791639+00:00"
+    },
+    "38acad7b9b53b38a": {
+      "title": "Ingénieur process",
+      "company": "Crouzet Maroc",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-process-at-crouzet-maroc-4507061337",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-process-at-crouzet-maroc-4507061337",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 55,
+      "matched_skills": [
+        "Ingénieur process"
+      ],
+      "first_seen": "2026-12-29T18:06:25.798557+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T18:06:25.798557+00:00"
+    },
+    "e5eb9e9eda276161": {
+      "title": "Supply chain manager",
+      "company": "Talents Partners",
+      "url": "https://ma.talent.com/view?id=650381521699342850",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 70,
+      "matched_skills": [
+        "Supply chain"
+      ],
+      "first_seen": "2026-12-29T18:06:29.070022+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T18:06:29.070022+00:00"
     }
   },
-  "last_updated": "2026-12-29T12:07:20.167097+00:00",
+  "last_updated": "2026-12-29T18:06:29.070022+00:00",
   "total_applied": 187,
   "total_simulated": 0
 }
