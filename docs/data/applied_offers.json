@@ -12407,9 +12407,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-28T18:10:50.250559+00:00"
+    },
+    "bf03d9425f60586b": {
+      "title": "Ingénieur QA Senior technico-fonctionnel - MAROC",
+      "company": "Onepoint",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-qa-senior-technico-fonctionnel-maroc-at-onepoint-4505028352",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@labelvie.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-qa-senior-technico-fonctionnel-maroc-at-onepoint-4505028352",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Qualité",
+        "Résolution de problèmes"
+      ],
+      "first_seen": "2026-12-29T12:07:20.167097+00:00",
+      "applied": true,
+      "applied_at": "2026-12-29T12:07:20.167097+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T12:07:20.167097+00:00"
     }
   },
-  "last_updated": "2026-12-28T18:10:50.250559+00:00",
-  "total_applied": 186,
+  "last_updated": "2026-12-29T12:07:20.167097+00:00",
+  "total_applied": 187,
   "total_simulated": 0
 }
