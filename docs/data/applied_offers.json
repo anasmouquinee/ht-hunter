@@ -12649,9 +12649,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-30T12:09:15.592411+00:00"
+    },
+    "18152d7d1dfb4fae": {
+      "title": "QC & Process Specialist",
+      "company": "Jotun Middle East, India and Africa (MEIA)",
+      "url": "https://ma.linkedin.com/jobs/view/qc-process-specialist-at-jotun-middle-east-india-and-africa-meia-4505858908",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/qc-process-specialist-at-jotun-middle-east-india-and-africa-meia-4505858908",
+      "hr_name": "Oumaïma Amahrit",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/ouma%C3%AFma-amahrit-9972a87a",
+      "is_remunerated": null,
+      "score": 73,
+      "matched_skills": [
+        "Six sigma",
+        "5s"
+      ],
+      "first_seen": "2026-12-30T18:07:21.649145+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-30T18:07:21.649145+00:00"
     }
   },
-  "last_updated": "2026-12-30T12:09:15.592411+00:00",
+  "last_updated": "2026-12-30T18:07:21.649145+00:00",
   "total_applied": 189,
   "total_simulated": 0
 }
