@@ -12581,9 +12581,77 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-30T00:08:49.818282+00:00"
+    },
+    "7316ac1c7c495775": {
+      "title": "Technicien Junior Pilote Atelier Editorial Schématique Electrique",
+      "company": "Aliantec",
+      "url": "https://ma.linkedin.com/jobs/view/technicien-junior-pilote-atelier-editorial-sch%C3%A9matique-electrique-at-aliantec-4507366525",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/technicien-junior-pilote-atelier-editorial-sch%C3%A9matique-electrique-at-aliantec-4507366525",
+      "hr_name": "Amina Ouguoujil",
+      "hr_linkedin_url": "https://fr.linkedin.com/in/amina-ouguoujil",
+      "is_remunerated": null,
+      "score": 76,
+      "matched_skills": [
+        "Qualité"
+      ],
+      "first_seen": "2026-12-30T12:08:06.698213+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-30T12:08:06.698213+00:00"
+    },
+    "2cdeee8cf32ed11c": {
+      "title": "Ingénieur Automaticien",
+      "company": "CID",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-automaticien-recrutement-cid-sala-al-jadida-190115.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 65,
+      "matched_skills": [
+        "Qualité",
+        "Tia portal",
+        "Automatisme"
+      ],
+      "first_seen": "2026-12-30T12:08:41.246863+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-30T12:08:41.246863+00:00"
+    },
+    "2f45a46a40d359d6": {
+      "title": "Ingénieur(e) Planification et Mobilité (Junior / Sénior)",
+      "company": "CID",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieure-planification-et-mobilite-junior-senior-recrutement-cid-sala-al-jadida-190106.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": null,
+      "score": 63,
+      "matched_skills": [
+        "Planification"
+      ],
+      "first_seen": "2026-12-30T12:09:15.592411+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-30T12:09:15.592411+00:00"
     }
   },
-  "last_updated": "2026-12-30T00:08:49.818282+00:00",
+  "last_updated": "2026-12-30T12:09:15.592411+00:00",
   "total_applied": 189,
   "total_simulated": 0
 }
